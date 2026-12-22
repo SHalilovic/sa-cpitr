@@ -1,0 +1,25 @@
+{
+ "note": "unchanged copies of the drivers of the earlier forks; paths relative to experiments_gpu/",
+ "files": {
+  "regimeA/regimeA_driver.py": {
+   "sha256": "36ea94e2a1e30cd14049ae3f41a2282ea75c7e089d86cf0d119a5f112f65d392",
+   "copy_of": "modeA_regimeA/code/regimeA_driver.py"
+  },
+  "regimeA/sens_weight.py": {
+   "sha256": "49fd82abe798d901392f335f131c095ccdd042e8bddfc76b29589d1257297a84",
+   "copy_of": "modeA_regimeA/code/sens_weight.py"
+  },
+  "regimeA/modeA_fix.py": {
+   "sha256": "32c7f0ad2ac1e27596ea3912416497b0ddcf0c650bbae89cc8a218790e10cec4",
+   "copy_of": "modeA_regimeA/code/modeA_fix.py"
+  },
+  "stress/stress_driver.py": {
+   "sha256": "0f67d42cbb7e9a64d4d6917d3d47828de6169b11f586d6a23584cfd75db44ffa",
+   "copy_of": "modeA_stress/code/stress_driver.py"
+  },
+  "stress/modeA_fix.py": {
+   "sha256": "32c7f0ad2ac1e27596ea3912416497b0ddcf0c650bbae89cc8a218790e10cec4",
+   "copy_of": "modeA_stress/code/modeA_fix.py"
+  }
+ }
+}

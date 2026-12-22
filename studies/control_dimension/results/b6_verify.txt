@@ -1,0 +1,7 @@
+PASS  W1 exact criticality at the returned controls: closed form = reference solver  [max relative difference 0.0e+00; reference-solver chi/tol: cap_p08_base_s0 0.1018, cap_p08_base_s1 2.2881, cap_p08_base_s2 0.0274, cap_p08_sa_s0 0.1018, cap_p08_sa_s1 0.0223, cap_p08_sa_s2 0.0274]
+PASS  W2 certifying bounds = last anchored terminal test = console value, <= tol, close to the exact chi  [cap_p08_sa_s0 0.102 tol (exact chi 0.102, console 1.018e-05); cap_p08_sa_s1 0.022 tol (exact chi 0.022, console 2.234e-06); cap_p08_sa_s2 0.027 tol (exact chi 0.027, console 2.743e-06)]
+PASS  W3 pairs identical up to the first SA solve, reproduced by a second implementation  [3 pairs]
+PASS  W4 certified counts per arm  [{"base": "0/3", "sa": "3/3"}]
+PASS  W5 capacity of all jobs = configuration chosen by the rule for p = 8  [{'width': 128, 'n_col': 1024, 'offline_epochs': 24000}, r = 1.635, target reached: False]
+INFO  W6 returned controls of the two arms  [seed 0: max |c_SA - c_CPITR| = 0.000e+00; seed 1: max |c_SA - c_CPITR| = 2.551e-02; seed 2: max |c_SA - c_CPITR| = 0.000e+00]
+ALL PASS

@@ -1,0 +1,332 @@
+{
+  "schema_version": 2,
+  "claim_id": "modeA_regimeA/S_c2w_w0_s0/off",
+  "repository": {
+    "commit": "unavailable",
+    "dirty": true
+  },
+  "command": [
+    "/usr/bin/python",
+    "modeA_regimeA/code/regimeA_driver.py",
+    "--fixture",
+    "S_c2w_w0_s0",
+    "--arm",
+    "off",
+    "--supp",
+    "<root>/supplementary_code",
+    "--rundir",
+    "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/run",
+    "--threads",
+    "4"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "runner-python",
+        "version": "3.12.3"
+      },
+      {
+        "name": "python",
+        "version": "3.12.3"
+      },
+      {
+        "name": "torch",
+        "version": "2.7.0a0+79aa17489c.nv25.04"
+      },
+      {
+        "name": "numpy",
+        "version": "1.26.4"
+      },
+      {
+        "name": "scipy",
+        "version": "1.15.2"
+      },
+      {
+        "name": "matplotlib",
+        "version": "3.10.1"
+      },
+      {
+        "name": "cuda",
+        "version": "12.9"
+      },
+      {
+        "name": "gpu",
+        "version": "NVIDIA RTX 6000 Ada Generation"
+      }
+    ],
+    "hardware": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39"
+  },
+  "mathematics": {
+    "assertion_tested": "Run of SA-CPITR on one fixture (sensitivity weight w = 0) with Mode A not applied; the comparison with the other arm of the fixture (deterministic replay) isolates the effect of the Mode A correction",
+    "coefficient_domain": "IEEE double precision on CPU and GPU; PDE reference solvers of the supplement",
+    "conventions": "certificates and tests of the supplement (src/); tol and event-layer flags as in the fixture",
+    "inputs": [
+      "fixture S_c2w_w0_s0: --cases case2 --solve_budget 5 --seed 0 --max_iters 20 --width 16 --offline_scale 0.25 --gap_target 0",
+      "sensitivity weight w = 0",
+      "intent: C2 weak, sensitivity weight w = 0, gap target off, cap 20"
+    ],
+    "bounds": {
+      "max_iters": 20,
+      "solve_budget": 5,
+      "seed": 0,
+      "threads": 4
+    },
+    "non_claims": [
+      "One seed and one configuration per fixture; no statement about other surrogates, problems or tolerances.",
+      "Certificates in the loop use the supplement's quadrature; the exact tests are applied post hoc by the analysis.",
+      "The run does not by itself establish an effect of Mode A; only the comparison with the other arm does."
+    ]
+  },
+  "randomness": {
+    "used": true,
+    "generator": "torch and numpy generators seeded by the supplement from --seed; deterministic kernels enforced by the driver",
+    "seed": 0
+  },
+  "run": {
+    "started_at": "2026-11-13T23:40:50.000080+00:00",
+    "runtime_seconds": 11227.764965,
+    "exit_status": 0,
+    "status": "completed",
+    "timeout_seconds": 172800.0,
+    "max_output_bytes": 536870912,
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": null,
+      "max_threads": 4
+    },
+    "missing_results": [],
+    "invalid_results": []
+  },
+  "execution_artifacts": [
+    "modeA_regimeA/code/regimeA_driver.py",
+    "modeA_regimeA/code/modeA_fix.py",
+    "modeA_regimeA/code/sens_weight.py",
+    "supplementary_code/src/case1_poisson2d.py",
+    "supplementary_code/src/case2_heat1d.py",
+    "supplementary_code/src/case2_heat1d_ood.py",
+    "supplementary_code/src/case3_semilinear1d.py",
+    "supplementary_code/src/case4_wave_spline.py",
+    "supplementary_code/src/case5_burgers_budget.py",
+    "supplementary_code/src/case5_burgers_budget_gap.py",
+    "supplementary_code/src/case5_burgers_ood.py",
+    "supplementary_code/src/case6_state_constraint.py",
+    "supplementary_code/src/cpitr_core.py",
+    "supplementary_code/src/run_campaign.py",
+    "supplementary_code/src/run_ood.py",
+    "supplementary_code/src/sa_cpitr/__init__.py",
+    "supplementary_code/src/sa_cpitr/case_config.py",
+    "supplementary_code/src/sa_cpitr/hybrid_cert.py",
+    "supplementary_code/src/sa_cpitr/ledger.py",
+    "supplementary_code/src/sa_cpitr/probes.py",
+    "supplementary_code/src/sa_cpitr/run_hybrid.py",
+    "supplementary_code/src/solvers/__init__.py",
+    "supplementary_code/src/solvers/anchors.py",
+    "supplementary_code/src/solvers/basis.py",
+    "supplementary_code/src/solvers/cases.py",
+    "supplementary_code/src/solvers/reference_optima.py",
+    "supplementary_code/src/solvers/splines.py",
+    "supplementary_code/src/solvers/reference_optima.json"
+  ],
+  "input_artifacts": [
+    {
+      "path": "modeA_regimeA/code/regimeA_driver.py",
+      "sha256": "36ea94e2a1e30cd14049ae3f41a2282ea75c7e089d86cf0d119a5f112f65d392",
+      "sha256_after": "36ea94e2a1e30cd14049ae3f41a2282ea75c7e089d86cf0d119a5f112f65d392"
+    },
+    {
+      "path": "modeA_regimeA/code/modeA_fix.py",
+      "sha256": "32c7f0ad2ac1e27596ea3912416497b0ddcf0c650bbae89cc8a218790e10cec4",
+      "sha256_after": "32c7f0ad2ac1e27596ea3912416497b0ddcf0c650bbae89cc8a218790e10cec4"
+    },
+    {
+      "path": "modeA_regimeA/code/sens_weight.py",
+      "sha256": "49fd82abe798d901392f335f131c095ccdd042e8bddfc76b29589d1257297a84",
+      "sha256_after": "49fd82abe798d901392f335f131c095ccdd042e8bddfc76b29589d1257297a84"
+    },
+    {
+      "path": "supplementary_code/src/case1_poisson2d.py",
+      "sha256": "a903024a2d22e5449fa66e454ca97bd71526049660795ff738e5f95db0707d6b",
+      "sha256_after": "a903024a2d22e5449fa66e454ca97bd71526049660795ff738e5f95db0707d6b"
+    },
+    {
+      "path": "supplementary_code/src/case2_heat1d.py",
+      "sha256": "6a2f748effce71bb5aa99cd8e32ff0fe82edbbce0f2247935264ce27d892d943",
+      "sha256_after": "6a2f748effce71bb5aa99cd8e32ff0fe82edbbce0f2247935264ce27d892d943"
+    },
+    {
+      "path": "supplementary_code/src/case2_heat1d_ood.py",
+      "sha256": "652b502c52ca6ad4a412e85e61de89cfee571406743f51228ec986d76959e448",
+      "sha256_after": "652b502c52ca6ad4a412e85e61de89cfee571406743f51228ec986d76959e448"
+    },
+    {
+      "path": "supplementary_code/src/case3_semilinear1d.py",
+      "sha256": "eb490e692911cfa129be6b31e2eee64425b15f3fabd0100570d7b7748b330cb9",
+      "sha256_after": "eb490e692911cfa129be6b31e2eee64425b15f3fabd0100570d7b7748b330cb9"
+    },
+    {
+      "path": "supplementary_code/src/case4_wave_spline.py",
+      "sha256": "1aba91ef4bbebebfca6586a04f11f4a359fe1839317667a7b5639767e8916477",
+      "sha256_after": "1aba91ef4bbebebfca6586a04f11f4a359fe1839317667a7b5639767e8916477"
+    },
+    {
+      "path": "supplementary_code/src/case5_burgers_budget.py",
+      "sha256": "3872997eabc041cba375061bfbb6faf1a909421d5284881dc8d5310d889d9862",
+      "sha256_after": "3872997eabc041cba375061bfbb6faf1a909421d5284881dc8d5310d889d9862"
+    },
+    {
+      "path": "supplementary_code/src/case5_burgers_budget_gap.py",
+      "sha256": "182d69a2c32fa4361ef1756c377f9cae3f9de85049c97a3590e3fe2c5f81a99c",
+      "sha256_after": "182d69a2c32fa4361ef1756c377f9cae3f9de85049c97a3590e3fe2c5f81a99c"
+    },
+    {
+      "path": "supplementary_code/src/case5_burgers_ood.py",
+      "sha256": "bc5c8b47a8cec15f645693b057a27d3caa7b5e4e78cb7fd869f7b7493c334337",
+      "sha256_after": "bc5c8b47a8cec15f645693b057a27d3caa7b5e4e78cb7fd869f7b7493c334337"
+    },
+    {
+      "path": "supplementary_code/src/case6_state_constraint.py",
+      "sha256": "0256036553b7e5d3a93777d4a2954073b3f2064a26f8a53f99e3f60d31bb788e",
+      "sha256_after": "0256036553b7e5d3a93777d4a2954073b3f2064a26f8a53f99e3f60d31bb788e"
+    },
+    {
+      "path": "supplementary_code/src/cpitr_core.py",
+      "sha256": "4f49c71d0d42f6260cd39763ade7401c4b6fc9bdd53284b55d0f5bee9c2c0dbd",
+      "sha256_after": "4f49c71d0d42f6260cd39763ade7401c4b6fc9bdd53284b55d0f5bee9c2c0dbd"
+    },
+    {
+      "path": "supplementary_code/src/run_campaign.py",
+      "sha256": "b84d621f8d4bcc96a83ee4a2de81e23ad08fbfd20e086e48bd5d7721fd1340d8",
+      "sha256_after": "b84d621f8d4bcc96a83ee4a2de81e23ad08fbfd20e086e48bd5d7721fd1340d8"
+    },
+    {
+      "path": "supplementary_code/src/run_ood.py",
+      "sha256": "adc4015c2cec45eff0e6eaf3ee6458eb2dcecc940bef2656a6694630ea6f446c",
+      "sha256_after": "adc4015c2cec45eff0e6eaf3ee6458eb2dcecc940bef2656a6694630ea6f446c"
+    },
+    {
+      "path": "supplementary_code/src/sa_cpitr/__init__.py",
+      "sha256": "f9fcb224715925ff70a4790636767858dd0dbc090e6765ad6f4a28e24bf09ebe",
+      "sha256_after": "f9fcb224715925ff70a4790636767858dd0dbc090e6765ad6f4a28e24bf09ebe"
+    },
+    {
+      "path": "supplementary_code/src/sa_cpitr/case_config.py",
+      "sha256": "cce9f33347b3f8014d7fad4228d012e9664b78a778881b2e96e7ed43df0b30d8",
+      "sha256_after": "cce9f33347b3f8014d7fad4228d012e9664b78a778881b2e96e7ed43df0b30d8"
+    },
+    {
+      "path": "supplementary_code/src/sa_cpitr/hybrid_cert.py",
+      "sha256": "c5d124e5495c117e1de5bab68436cb88cbaa024d467f8b2a2cb0796d191ee440",
+      "sha256_after": "c5d124e5495c117e1de5bab68436cb88cbaa024d467f8b2a2cb0796d191ee440"
+    },
+    {
+      "path": "supplementary_code/src/sa_cpitr/ledger.py",
+      "sha256": "395c859965c31a46a028d72614099a7d082ad559b53ee94202d83dcb35a56cb5",
+      "sha256_after": "395c859965c31a46a028d72614099a7d082ad559b53ee94202d83dcb35a56cb5"
+    },
+    {
+      "path": "supplementary_code/src/sa_cpitr/probes.py",
+      "sha256": "fb1869def798bc3f4c4f45aff101d89d2258b3851ff9206925a04ea1b236776e",
+      "sha256_after": "fb1869def798bc3f4c4f45aff101d89d2258b3851ff9206925a04ea1b236776e"
+    },
+    {
+      "path": "supplementary_code/src/sa_cpitr/run_hybrid.py",
+      "sha256": "6cc14eee36ea09b6189b76f84766e13bfe765785b4d7a2aaf8fe031a2a0b733f",
+      "sha256_after": "6cc14eee36ea09b6189b76f84766e13bfe765785b4d7a2aaf8fe031a2a0b733f"
+    },
+    {
+      "path": "supplementary_code/src/solvers/__init__.py",
+      "sha256": "98821db517a04bbb46958b898771c9ed3f28a4573de418f1994469a76ed74640",
+      "sha256_after": "98821db517a04bbb46958b898771c9ed3f28a4573de418f1994469a76ed74640"
+    },
+    {
+      "path": "supplementary_code/src/solvers/anchors.py",
+      "sha256": "ea4b3742d842774139f064c1f32612162bb01a9b7fab0d762a44e86acb9d680f",
+      "sha256_after": "ea4b3742d842774139f064c1f32612162bb01a9b7fab0d762a44e86acb9d680f"
+    },
+    {
+      "path": "supplementary_code/src/solvers/basis.py",
+      "sha256": "643b579856555d328b3966f603bf29c5ae1ed74ae9fbd71c3e5b5a20dee62651",
+      "sha256_after": "643b579856555d328b3966f603bf29c5ae1ed74ae9fbd71c3e5b5a20dee62651"
+    },
+    {
+      "path": "supplementary_code/src/solvers/cases.py",
+      "sha256": "e8123276f4ac6cda3902d23656ac8f10035571ee4399444f0acdc2d3f137f6be",
+      "sha256_after": "e8123276f4ac6cda3902d23656ac8f10035571ee4399444f0acdc2d3f137f6be"
+    },
+    {
+      "path": "supplementary_code/src/solvers/reference_optima.py",
+      "sha256": "4d558c065273346e59c48f344b8876d70059b0c7b36710f7fcf3dbdce3d21f7a",
+      "sha256_after": "4d558c065273346e59c48f344b8876d70059b0c7b36710f7fcf3dbdce3d21f7a"
+    },
+    {
+      "path": "supplementary_code/src/solvers/splines.py",
+      "sha256": "1fbcd5b69ab730a3448ed9bdda2869fa535f6e95a5df36fba42a985462a7c867",
+      "sha256_after": "1fbcd5b69ab730a3448ed9bdda2869fa535f6e95a5df36fba42a985462a7c867"
+    },
+    {
+      "path": "supplementary_code/src/solvers/reference_optima.json",
+      "sha256": "42c6a6a64d6c0154f9b990afd20129cc475f75bcd1ddec8566b17c40cda5d1ff",
+      "sha256_after": "42c6a6a64d6c0154f9b990afd20129cc475f75bcd1ddec8566b17c40cda5d1ff"
+    }
+  ],
+  "output_directory": "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off",
+  "declared_results": [
+    "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/run/run_manifest.json",
+    "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/run/case2_heat1d_twoparam/summary.json",
+    "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/run/case2_heat1d_twoparam/log.csv",
+    "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/run/case2_heat1d_twoparam/fork_events.json"
+  ],
+  "outputs": [
+    {
+      "path": "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/stdout.txt",
+      "sha256": "cf0357dd6c21bc7028af119f64a7945f4626268221a2230b5fca3dd0642df64c",
+      "kind": "log"
+    },
+    {
+      "path": "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "log"
+    },
+    {
+      "path": "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/run/run_manifest.json",
+      "sha256": "1e94d444362fed047329f985a275eb1cda6b7dd309ea305ced0e23403c33138f",
+      "kind": "result"
+    },
+    {
+      "path": "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/run/case2_heat1d_twoparam/summary.json",
+      "sha256": "09c8123768e347a1ccf265f5083d49768eb4956a5efc4062c4b2eb4baadccac9",
+      "kind": "result"
+    },
+    {
+      "path": "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/run/case2_heat1d_twoparam/log.csv",
+      "sha256": "424a8224f1813ccdd159cb74e8bfbe3bf124403974876e9ea0e75ad0717f02da",
+      "kind": "result"
+    },
+    {
+      "path": "modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s0/off/run/case2_heat1d_twoparam/fork_events.json",
+      "sha256": "eb4c3234d60d30b1a93912c0ab81fed4d8707197b735f2a7bf68ecbe93a76b9f",
+      "kind": "result"
+    }
+  ],
+  "checks": [
+    {
+      "check": "input hashes unchanged",
+      "passed": true
+    },
+    {
+      "check": "process exited successfully within enforced limits",
+      "passed": true
+    },
+    {
+      "check": "declared result files are present and regular",
+      "passed": true
+    }
+  ],
+  "result": "Run completed; mathematical assertion requires interpretation and review.",
+  "residual_risks": [
+    "Command success does not establish the mathematical interpretation.",
+    "Only listed input artifacts are pinned; external dependencies need recorded versions.",
+    "The thread cap uses conventional environment variables; a child program may ignore them."
+  ]
+}

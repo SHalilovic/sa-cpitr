@@ -1,0 +1,28 @@
+{
+ "runs": 12,
+ "runs_with_a_stall": 10,
+ "centers": 71,
+ "stalled_centers": 39,
+ "steps_computed": 45,
+ "accepted_steps": 36,
+ "steps_from_stalled_center": 15,
+ "accepted_from_stalled_center": 12,
+ "of_which_true_descent_ok": 12,
+ "min_rho_true_from_stalled": 0.9929474105685455,
+ "certified_runs_with_a_stall": 7,
+ "eta1": 0.1,
+ "sa_cpitr": {
+  "stalled_centers": 13,
+  "centers": 28,
+  "accepted_steps": 18,
+  "accepted_from_stalled_center": 6,
+  "of_which_true_descent_ok": 6
+ },
+ "cpitr": {
+  "stalled_centers": 26,
+  "centers": 43,
+  "accepted_steps": 18,
+  "accepted_from_stalled_center": 6,
+  "of_which_true_descent_ok": 6
+ }
+}

@@ -1,0 +1,189 @@
+
+==============================================================================
+  job cal_p08_w64_n1024_e6000_s0  (cal)  c2p_heat1d_pmodes  p=8  budget=0  seed=0  width=64  n_col=1024  offline_epochs=6000  max_iters=0
+  source: flags[--diff,--p]  set_defaults[-]  ctor(p)
+==============================================================================
+[cfg] case=c2p_heat1d_pmodes p=8 device=cuda outdir=<root>/psweep_v2/runs/cal_p08_w64_n1024_e6000_s0/run/c2p_heat1d_pmodes
+[SA] budget=0 roles=['R1', 'R2', 'R3'] triggers=['E1', 'E2', 'E3', 'E4'] theta=0.5 solver=c2p_heat1d level=0 constants={'D': 0.1, 'p': 8.0}
+[c2p] p=8, D=0.1, width=64, A*_1=5, A*_p=0.625
+[net] width=64 depth=4 trainable parameters=13,249
+[offline] training parametric PINN ...
+  [offline] ep     0  loss 6.434e+01
+  [offline] ep   500  loss 3.928e+01
+  [offline] ep  1000  loss 2.217e+01
+  [offline] ep  1500  loss 1.299e+01
+  [offline] ep  2000  loss 1.069e+01
+  [offline] ep  2500  loss 8.476e+00
+  [offline] ep  3000  loss 9.606e+00
+  [offline] ep  3500  loss 1.043e+01
+  [offline] ep  4000  loss 7.133e+00
+  [offline] ep  4500  loss 6.820e+00
+  [offline] ep  5000  loss 6.307e+00
+  [offline] ep  5500  loss 5.284e+00
+[nlp] inner solver: requested=auto -> ladder=['trust-constr', 'SLSQP']  (cyipopt not installed)
+{
+  "case": "c2p_heat1d_pmodes",
+  "p": 8,
+  "status": "max_iters",
+  "terminal_certificate": false,
+  "terminal_certificate_anchored": false,
+  "terminal_certificate_relative": false,
+  "gates_held_all_iters": true,
+  "gate_stall_iters": [],
+  "certified_run": false,
+  "c_final": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "terminal_bound": null,
+  "best_certified_bound": Infinity,
+  "best_iter": -1,
+  "best_point": null,
+  "returned_iterate": "terminal",
+  "returned_bound": 1.2519944468475854,
+  "terminal_point": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "eta_g_final": 0.5770570133287463,
+  "eta_J_final": 0.6678798520468314,
+  "chi_final": 0.6749374335188392,
+  "n_parameters": 13249,
+  "width": 64,
+  "depth": 4,
+  "eta_g_floor": null,
+  "eta_J_floor": null,
+  "chi_min": null,
+  "offline_seconds": 976.4079382419586,
+  "eta_g_probe": 0.177115683404478,
+  "gate_scale_mode": "abs",
+  "gate_scale_S_final": 1.0,
+  "gate_scale_source": "abs",
+  "inner_method_resolved": "trust-constr",
+  "pred_zero_iters": [],
+  "inner_fallback_iters": [],
+  "terminal_refine_iters": [],
+  "eta_g_required": 0.0,
+  "noise_reject_iters": [],
+  "delta_min_effective": 0.0001,
+  "delta_final": 1.0,
+  "control_basis": "sin(k pi x), k=1..p: orthogonal but not normalized, as in case 2",
+  "optimality_gap": {
+    "mu_hat": -0.2116369481218623,
+    "L_hat": 0.38657951947549674,
+    "lambda_min_H_theta": 0.00026374164789634037,
+    "lambda_max_H_theta": 0.17467882970573845,
+    "E_spectral": 0.2119006897697583,
+    "E_frobenius": 0.21668786784589117,
+    "hessian_constant": true,
+    "gap_certified": false,
+    "reason": "mu_hat <= 0: surrogate not accurate enough (||E||_2 >= lambda_min(H_theta)) or Hessian not positive definite"
+  },
+  "iters": 0,
+  "accepts": 0,
+  "wall_seconds": 976.4086425304413,
+  "seed": 0,
+  "offline_scale": 1.0,
+  "frozen_surrogate": false,
+  "e1_guard": "race",
+  "abstain_policy": "budget_first",
+  "ej_policy": "demand",
+  "r1_gain_expect": 0.05,
+  "abstained_with_budget": null,
+  "e2_suppressed_iters": [],
+  "budget_first_events": [],
+  "kappa_hat": {
+    "kappa_C_max": 0.0,
+    "kappa_s_max": 0.0,
+    "kappa_hat": 0.0
+  },
+  "constants": {
+    "eta1": 0.1,
+    "eta2": 0.75,
+    "kappa_g": 0.015625,
+    "kappa_J": 0.03125,
+    "tol": 0.0001
+  },
+  "validation": {
+    "A_final": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "A_true_opt": [
+      5.0,
+      2.5,
+      1.6666666666666667,
+      1.25,
+      1.0,
+      0.8333333333333334,
+      0.7142857142857143,
+      0.625
+    ],
+    "p_modes": 8,
+    "abs_A_error": 4.359699516627659,
+    "J_true": 1.4036285687330081,
+    "true_state_L2Q": 0.03143542274068294,
+    "certified_state_L2Q": 0.2596097855338135,
+    "effectivity": 8.258511033091116
+  },
+  "sa": {
+    "enabled": false,
+    "roles": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "triggers": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "gain_theta": 0.5,
+    "solver_case": "c2p_heat1d",
+    "solver_level": 0,
+    "mode_A_iters": [],
+    "r3_attempts": [],
+    "r3_when": "shortfall",
+    "r3_patience": 1,
+    "consistency": {
+      "checked": false,
+      "ok": null,
+      "gap": null,
+      "allowed": null,
+      "action": "none"
+    },
+    "anchors_disabled": false,
+    "anchored_rows": 0,
+    "solve_budget": 0,
+    "solves_spent": 0,
+    "solves_by_role": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "n_state_solves": 0,
+    "n_tangent_solves": 0,
+    "solve_events": []
+  }
+}
+[psweep] cal_p08_w64_n1024_e6000_s0: status=max_iters  anchored certificates: 0 of 0 requests, 0 not evaluated  loop from the revised src: True  wall=1939s

@@ -1,0 +1,6 @@
+PASS  V1 exact criticality at the returned controls: closed form = reference solver  [max relative difference 1.4e-13]
+PASS  V2 certifying bounds = last anchored terminal test = console value, <= tol, close to the exact chi  [fix_p04_sa_s0 0.035 tol (exact chi 0.035); fix_p04_sa_s1 0.147 tol (exact chi 0.147); fix_p04_sa_s2 0.054 tol (exact chi 0.054); fix_p08_sa_s0 0.250 tol (exact chi 0.250); fix_p08_sa_s1 0.548 tol (exact chi 0.548)]
+PASS  V3 first differing row of every pair reproduced by a second implementation  [9 pairs]
+PASS  V4 certified counts of the new runs per p  [{"4": "3/3", "8": "2/3", "16": "0/3"}]
+PASS  V5 calibration reference = median of the three p = 4 jobs; ratios consistent
+ALL PASS

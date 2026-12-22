@@ -1,0 +1,16 @@
+{
+ "note": "revised supplement = submitted supplement with two files of src/sa_cpitr/ replaced",
+ "files": {
+  "src/sa_cpitr/hybrid_cert.py": {
+   "submitted_sha256": "c5d124e5495c117e1de5bab68436cb88cbaa024d467f8b2a2cb0796d191ee440",
+   "revised_sha256": "c18afc4c2e5c9e6b409b219a9c1f0d5d102a80293533ddd4f0f4b2e2908be2bf",
+   "change": "fix revision 2: Mode A correction for the current network"
+  },
+  "src/sa_cpitr/run_hybrid.py": {
+   "submitted_sha256": "6cc14eee36ea09b6189b76f84766e13bfe765785b4d7a2aaf8fe031a2a0b733f",
+   "revised_sha256": "aba434de34fe9d2e79950d33fc47830ddafcd3c41beba4e84c189544d2542acd",
+   "change": "futility count after Mode A entries; anchored terminal test at Mode A entries"
+  }
+ },
+ "unchanged_files": 164
+}

@@ -1,0 +1,231 @@
+
+==============================================================================
+  case2_heat1d_ood   budget=5 roles=R1,R2,R3 triggers=E1,E2,E3,E4 frozen=False
+  config: width=64  depth=4  n_cert=64  alpha=0.01  delta0=1.0  tol=0.0001  max_iters=20  offline_epochs=6000  refine_epochs=0  max_refine_rounds=0  lbfgs_steps=0
+  ood:    ood_train_hi=[2.0, 1.0]  ood_bounds=big  ood_big_hi=20.0
+  source: flags[--diff,--ood_train_hi,--ood_bounds,--ood_big_hi]  set_defaults[-]  ctor()
+==============================================================================
+[cfg] case=case2_heat1d_ood p=2 device=cuda outdir=<root>/modeA_stress/runs_modeA_stress/A_c2ood_norefine_s1/on/run/case2_heat1d_ood
+[SA] budget=5 roles=['R1', 'R2', 'R3'] triggers=['E1', 'E2', 'E3', 'E4'] theta=0.5 solver=case2_heat1d level=0 constants={'D': 0.1}
+[ood] case2: training box [(-1.0, 2.0), (-1.0, 1.0)], design space [(-1.0, 20.0), (-1.0, 20.0)], start [1.0, 1.0], true optimum [5.0, 2.0] at distance 3.162 outside the box
+[net] width=64 depth=4 trainable parameters=12,865
+[offline] training parametric PINN ...
+  [offline] ep     0  loss 3.070e+00
+  [offline] ep   500  loss 2.159e-01
+  [offline] ep  1000  loss 1.126e-01
+  [offline] ep  1500  loss 9.228e-02
+  [offline] ep  2000  loss 7.100e-02
+  [offline] ep  2500  loss 6.302e-02
+  [offline] ep  3000  loss 5.334e-02
+  [offline] ep  3500  loss 1.192e-01
+  [offline] ep  4000  loss 5.300e-02
+  [offline] ep  4500  loss 4.643e-02
+  [offline] ep  5000  loss 4.483e-02
+  [offline] ep  5500  loss 3.993e-02
+[nlp] inner solver: requested=auto -> ladder=['trust-constr', 'SLSQP']  (cyipopt not installed)
+[k= 0] |c|=  2.2621 D=2.00e+00 chi=6.818e-01 eta_g=3.820e-02 rho= 0.905 acc=1 mode=tr solves=0 (0.7s)
+[k= 1] |c|=  4.1774 D=2.00e+00 chi=5.097e-01 eta_g=8.716e-02 rho= 0.621 acc=1 mode=tr solves=0 (0.8s)
+      [SA] E2 suppressed at k=2: pred-limited rejection (sum eta_J=1.98e+00, (rho_raw-eta1)*pred=8.84e-02, expected gain 0.05); dead-zone streak 1
+[k= 2] |c|=  4.1774 D=2.00e+00 chi=1.545e-01 eta_g=5.911e-01 rho=-19.160 acc=0 mode=tr solves=0 (1.5s)
+      [SA] E2 suppressed at k=3: pred-limited rejection (sum eta_J=1.98e+00, (rho_raw-eta1)*pred=8.84e-02, expected gain 0.05); dead-zone streak 2
+[k= 3] |c|=  4.1774 D=2.00e+00 chi=1.545e-01 eta_g=5.911e-01 rho=-19.160 acc=0 mode=tr solves=0 (1.5s)
+      [SA] R2 solve at k=4: delta_a=3.669e-13 valid=True (budget 4 left)
+      [SA] consistency OK at k=4: ||g_theta-g_a||=2.441e-02 <= eta_g+eta_g^h=5.911e-01
+      [fork] enter_mode_A #0 at k=4 via budget-first (futility): APPLIED; net 31b9c57e1204
+      [SA] budget-first (futility): R2 -> MODE A, eta_g 5.911e-01 -> 2.934e-13
+      [SA] E2 suppressed at k=4: pred-limited rejection (sum eta_J=1.81e+00, (rho_raw-eta1)*pred=8.35e-02, expected gain 0.05); dead-zone streak 3
+[k=4] TERMINATE: value dead zone -- 3 consecutive pred-limited width rejections at chi=1.738e-01 (tol 1.0e-04); best bound 5.969e-01
+{
+  "case": "case2_heat1d_ood",
+  "p": 2,
+  "status": "value_dead_zone",
+  "terminal_certificate": false,
+  "terminal_certificate_anchored": false,
+  "terminal_certificate_relative": false,
+  "gates_held_all_iters": false,
+  "gate_stall_iters": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "certified_run": false,
+  "c_final": [
+    3.990474433606977,
+    1.235691289714363
+  ],
+  "terminal_bound": 0.17384325666468126,
+  "best_certified_bound": 0.5968677964138734,
+  "best_iter": 1,
+  "best_point": [
+    1.9981813829782864,
+    1.0602820587842448
+  ],
+  "returned_iterate": "terminal",
+  "returned_bound": 0.17384325666468126,
+  "terminal_point": [
+    3.990474433606977,
+    1.235691289714363
+  ],
+  "eta_g_final": 2.9336308287583544e-13,
+  "eta_J_final": 0.03421196464073191,
+  "chi_final": 0.17384325666438788,
+  "n_parameters": 12865,
+  "width": 64,
+  "depth": 4,
+  "eta_g_floor": 2.9336308287583544e-13,
+  "eta_J_floor": 0.026913771917335353,
+  "chi_min": 0.15448365455377944,
+  "offline_seconds": 197.5308747291565,
+  "eta_g_probe": 2.9336308287583544e-13,
+  "gate_scale_mode": "abs",
+  "gate_scale_S_final": 1.0,
+  "gate_scale_source": "abs",
+  "inner_method_resolved": "trust-constr",
+  "pred_zero_iters": [],
+  "inner_fallback_iters": [],
+  "terminal_refine_iters": [],
+  "eta_g_required": 0.0,
+  "noise_reject_iters": [
+    2,
+    3,
+    4
+  ],
+  "delta_min_effective": 0.0001,
+  "delta_final": 2.0,
+  "control_basis": "sin(k pi x), k=1,2: ORTHOGONAL but not normalized (||.||_L2 = 1/sqrt2), so coefficient norm = sqrt2 x L2(Omega) norm -- a fixed constant",
+  "optimality_gap": {
+    "mu_hat": -0.706449991650792,
+    "L_hat": 0.8589214552088942,
+    "lambda_min_H_theta": 0.025831981224723636,
+    "lambda_max_H_theta": 0.12663948233337863,
+    "E_spectral": 0.7322819728755156,
+    "E_frobenius": 0.7323128081713906,
+    "hessian_constant": true,
+    "gap_certified": false,
+    "reason": "mu_hat <= 0: surrogate not accurate enough (||E||_2 >= lambda_min(H_theta)) or Hessian not positive definite"
+  },
+  "iters": 5,
+  "accepts": 2,
+  "wall_seconds": 205.03344678878784,
+  "seed": 1,
+  "offline_scale": 1.0,
+  "frozen_surrogate": false,
+  "e1_guard": "race",
+  "abstain_policy": "budget_first",
+  "ej_policy": "demand",
+  "r1_gain_expect": 0.05,
+  "abstained_with_budget": 4,
+  "e2_suppressed_iters": [
+    2,
+    3,
+    4
+  ],
+  "budget_first_events": [
+    {
+      "k": 4,
+      "reason": "futility",
+      "role": "R2",
+      "outcome": "mode_A",
+      "eta_g_h": 2.9336308287583544e-13
+    }
+  ],
+  "kappa_hat": {
+    "kappa_C_max": 0.0,
+    "kappa_s_max": 0.179684960167159,
+    "kappa_hat": 0.179684960167159
+  },
+  "constants": {
+    "eta1": 0.1,
+    "eta2": 0.75,
+    "kappa_g": 0.015625,
+    "kappa_J": 0.03125,
+    "tol": 0.0001
+  },
+  "validation": {
+    "A_final": [
+      3.990474433606977,
+      1.235691289714363
+    ],
+    "A_true_opt": [
+      5.0,
+      2.0
+    ],
+    "abs_A_error": 1.2662186516631508,
+    "J_true": 0.09815375213876568,
+    "true_state_L2Q": 0.04553626166003981,
+    "certified_state_L2Q": 0.23662235254574526,
+    "effectivity": 5.196349983938019,
+    "ood_train_hi1": 2.0,
+    "ood_train_hi2": 1.0,
+    "ood_dist_final": 2.0043799178025696,
+    "ood_dist_opt": 3.1622776601683795,
+    "ood_final_outside": 1,
+    "ood_bounds_hi": 20.0
+  },
+  "sa": {
+    "enabled": true,
+    "roles": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "triggers": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "gain_theta": 0.5,
+    "solver_case": "case2_heat1d",
+    "solver_level": 0,
+    "mode_A_iters": [
+      4
+    ],
+    "r3_attempts": [],
+    "r3_when": "shortfall",
+    "r3_patience": 1,
+    "consistency": {
+      "checked": true,
+      "ok": true,
+      "gap": 0.02441284591089762,
+      "allowed": 0.5910979341943031,
+      "action": "none"
+    },
+    "anchors_disabled": false,
+    "anchored_rows": 1,
+    "solve_budget": 5,
+    "solves_spent": 1,
+    "solves_by_role": {
+      "R1": 0,
+      "R2": 1,
+      "R3": 0,
+      "R4": 0
+    },
+    "n_state_solves": 1,
+    "n_tangent_solves": 2,
+    "solve_events": [
+      {
+        "role": "R2",
+        "k": 4,
+        "note": "budget-first (futility)",
+        "delta_a": 3.6694946551238374e-13,
+        "level": 0,
+        "valid": true,
+        "c": [
+          3.990474433606977,
+          1.235691289714363
+        ]
+      }
+    ]
+  }
+}
+
+======================================================================================================================
+case                        status                         cert anch      bound        chi solv modeA     d_ref     sec
+----------------------------------------------------------------------------------------------------------------------
+case2_heat1d_ood            value_dead_zone                  no    -  1.738e-01  1.738e-01    1     1 1.266e+00     205
+----------------------------------------------------------------------------------------------------------------------
+wall 0.06 h
+[fork] A_c2ood_norefine_s1 arm on: {'case2ood': 'value_dead_zone'}  entries=1  recomputations=1  wall=208s

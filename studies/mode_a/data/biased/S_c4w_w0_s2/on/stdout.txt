@@ -1,0 +1,287 @@
+[sens] sensitivity terms of the PINN loss weighted by w = 0 (patched: cpitr_core)
+
+==============================================================================
+  case4_wave_spline   budget=5 roles=R1,R2,R3 triggers=E1,E2,E3,E4 r3_when=shortfall
+  config: width=16  depth=4  n_cert=48  alpha=0.001  delta0=1.0  tol=0.0001  max_iters=20  offline_epochs=3000  refine_epochs=300  max_refine_rounds=5  lbfgs_steps=60
+  source: flags[--p,--wave_c,--T,--energy_max]  set_defaults[alpha=0.001,delta0=1.0,n_cert=48,width=128]  ctor(p)
+==============================================================================
+[cfg] case=case4_wave_spline p=12 device=cuda outdir=<root>/modeA_regimeA/runs_modeA_regimeA/S_c4w_w0_s2/on/run/case4_wave_spline
+[cfg] offline_scale=0.25: offline_epochs=750, refine_epochs=75
+[SA] budget=5 roles=['R1', 'R2', 'R3'] triggers=['E1', 'E2', 'E3', 'E4'] theta=0.5 solver=case4_wave_spline level=0 constants={'a_speed': 1.0, 'T': 1.0, 'alpha': 0.001}
+[net] width=16 depth=4 trainable parameters=1,073
+[offline] training parametric PINN ...
+  [offline] ep     0  loss 6.670e+00
+  [offline] ep    62  loss 6.291e+00
+  [offline] ep   124  loss 6.296e+00
+  [offline] ep   186  loss 6.253e+00
+  [offline] ep   248  loss 5.772e+00
+  [offline] ep   310  loss 6.087e+00
+  [offline] ep   372  loss 5.957e+00
+  [offline] ep   434  loss 6.309e+00
+  [offline] ep   496  loss 6.219e+00
+  [offline] ep   558  loss 5.947e+00
+  [offline] ep   620  loss 6.307e+00
+  [offline] ep   682  loss 6.238e+00
+  [offline] ep   744  loss 5.788e+00
+[nlp] inner solver: requested=auto -> ladder=['trust-constr', 'SLSQP']  (cyipopt not installed)
+      [k=0] grad-gate round 1/5: eta_g=9.220e-03 target=4.756e-05 deficit=193.9 S=1.000e+00  (19s)
+      [k=0] grad-gate round 2/5: eta_g=9.179e-03 target=4.697e-05 deficit=195.4 S=1.000e+00  (38s)
+      [k=0] grad-gate round 3/5: eta_g=9.158e-03 target=4.650e-05 deficit=196.9 S=1.000e+00  (56s)
+      [k=0] grad-gate round 4/5: eta_g=9.108e-03 target=4.548e-05 deficit=200.3 S=1.000e+00  (76s)
+      [k=0] grad-gate round 5/5: eta_g=9.096e-03 target=4.522e-05 deficit=201.2 S=1.000e+00  (96s)
+[k= 0] |c|=  0.0000 D=1.00e+00 chi=2.894e-03 eta_g=9.096e-03 rho=-0.148 acc=0 mode=tr solves=0 (282.6s)
+      [k=1] grad-gate round 1/5: eta_g=9.014e-03 target=4.350e-05 deficit=207.2 S=1.000e+00  (21s)
+      [k=1] grad-gate round 2/5: eta_g=8.992e-03 target=4.305e-05 deficit=208.9 S=1.000e+00  (40s)
+      [k=1] grad-gate round 3/5: eta_g=8.988e-03 target=4.296e-05 deficit=209.2 S=1.000e+00  (58s)
+      [k=1] grad-gate round 4/5: eta_g=8.968e-03 target=4.256e-05 deficit=210.7 S=1.000e+00  (76s)
+      [k=1] grad-gate round 5/5: eta_g=8.962e-03 target=4.244e-05 deficit=211.2 S=1.000e+00  (93s)
+      [SA] E2 noise streak -> R1 recentering scheduled
+[k= 1] |c|=  0.0000 D=1.00e+00 chi=2.716e-03 eta_g=8.962e-03 rho=-0.356 acc=0 mode=tr solves=0 (283.1s)
+      [SA] R1 solve at k=2: delta_a=0.000e+00 valid=True (budget 4 left)
+      [SA] R1 sharpened eta_J 1.385e-07 -> 2.565e-08
+      [k=2] grad-gate round 1/5: eta_g=8.953e-03 target=4.225e-05 deficit=211.9 S=1.000e+00  (21s)
+      [k=2] grad-gate round 2/5: eta_g=8.922e-03 target=4.163e-05 deficit=214.3 S=1.000e+00  (39s)
+      [k=2] grad-gate round 3/5: eta_g=8.919e-03 target=4.157e-05 deficit=214.6 S=1.000e+00  (60s)
+      [k=2] grad-gate round 4/5: eta_g=8.915e-03 target=4.148e-05 deficit=214.9 S=1.000e+00  (79s)
+      [k=2] grad-gate round 5/5: eta_g=8.911e-03 target=4.142e-05 deficit=215.2 S=1.000e+00  (98s)
+      [SA] R2 solve at k=2: delta_a=0.000e+00 valid=True (budget 3 left)
+      [SA] consistency OK at k=2: ||g_theta-g_a||=3.858e-03 <= eta_g+eta_g^h=8.911e-03
+      [fork] enter_mode_A #0 at k=2 via E1 lost race: APPLIED; net 655f8db4719b
+      [SA] E1 lost race (deficit 215.2) -> MODE A: eta_g 8.911e-03 -> 1.238e-08
+[k=2] TERMINATE: gate unreachable -- deficit d=215.2, projected 944 more iterations
+[return] restoring BEST certified iterate k=2: bound 1.156e-02
+      [modeA-fix] delta recomputed for the current surrogate (net version 20): |shift|=2.508e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 20): |shift|=7.205e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 21): |shift|=5.901e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 21): |shift|=7.393e-06
+{
+  "case": "case4_wave_spline",
+  "p": 12,
+  "status": "certification_futile",
+  "terminal_certificate": false,
+  "terminal_certificate_anchored": false,
+  "terminal_certificate_relative": false,
+  "gates_held_all_iters": false,
+  "gate_stall_iters": [
+    0,
+    1,
+    2
+  ],
+  "certified_run": false,
+  "c_final": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "terminal_bound": 0.01167849845305317,
+  "best_certified_bound": 0.011562002770053793,
+  "best_iter": 2,
+  "best_point": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "returned_iterate": "best",
+  "returned_bound": 0.005499801888066826,
+  "terminal_point": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "eta_g_final": 1.2375090089037821e-08,
+  "eta_J_final": 1.0129988770614098e-07,
+  "chi_final": 0.005499789512976737,
+  "n_parameters": 1073,
+  "width": 16,
+  "depth": 4,
+  "eta_g_floor": 0.008962297288741873,
+  "eta_J_floor": 1.3832739132780843e-07,
+  "chi_min": 0.0027162011643112973,
+  "offline_seconds": 70.98964881896973,
+  "eta_g_probe": 1.2375090089037821e-08,
+  "gate_scale_mode": "abs",
+  "gate_scale_S_final": 1.0,
+  "gate_scale_source": "abs",
+  "inner_method_resolved": "trust-constr",
+  "pred_zero_iters": [],
+  "inner_fallback_iters": [],
+  "terminal_refine_iters": [],
+  "eta_g_required": 0.0,
+  "noise_reject_iters": [
+    0,
+    1
+  ],
+  "delta_min_effective": 0.0005,
+  "delta_final": 1.0,
+  "control_basis": "cubic B-splines in t: NEITHER orthogonal NOR normalized. Coefficient norm and L2(0,T) norm of g(t) differ by the B-spline Gram matrix (bounded equivalence, not equality), so certified radii are statements about COEFFICIENTS",
+  "optimality_gap": {
+    "mu_hat": -0.10277197610175455,
+    "L_hat": 0.10783910896426685,
+    "lambda_min_H_theta": 0.0009999999999999994,
+    "lambda_max_H_theta": 0.004067132862512314,
+    "E_spectral": 0.10377197610175454,
+    "E_frobenius": 0.10377323487961385,
+    "hessian_constant": true,
+    "gap_certified": false,
+    "reason": "mu_hat <= 0: surrogate not accurate enough (||E||_2 >= lambda_min(H_theta)) or Hessian not positive definite"
+  },
+  "iters": 2,
+  "accepts": 0,
+  "wall_seconds": 735.294224023819,
+  "seed": 2,
+  "offline_scale": 0.25,
+  "frozen_surrogate": false,
+  "e1_guard": "race",
+  "abstain_policy": "budget_first",
+  "ej_policy": "demand",
+  "r1_gain_expect": 0.05,
+  "abstained_with_budget": 3,
+  "e2_suppressed_iters": [],
+  "budget_first_events": [],
+  "kappa_hat": {
+    "kappa_C_max": 0.0,
+    "kappa_s_max": 0.004663689390605808,
+    "kappa_hat": 0.004663689390605808
+  },
+  "constants": {
+    "eta1": 0.1,
+    "eta2": 0.75,
+    "kappa_g": 0.015625,
+    "kappa_J": 0.03125,
+    "tol": 0.0001
+  },
+  "validation": {
+    "J_true_modal": 0.005625,
+    "q_T": 0.0,
+    "qdot_T": 0.0,
+    "true_stateT_L2": 1.642558141595349e-07,
+    "certified_stateT_L2": 9.5499452324409e-07,
+    "effectivity": 5.814068306383013,
+    "energy_used": 0.0,
+    "energy_max": 9.0
+  },
+  "sa": {
+    "enabled": true,
+    "roles": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "triggers": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "gain_theta": 0.5,
+    "solver_case": "case4_wave_spline",
+    "solver_level": 0,
+    "mode_A_iters": [
+      2
+    ],
+    "r3_attempts": [],
+    "r3_when": "shortfall",
+    "r3_patience": 1,
+    "consistency": {
+      "checked": true,
+      "ok": true,
+      "gap": 0.003858154883171183,
+      "allowed": 0.008911445345301043,
+      "action": "none"
+    },
+    "anchors_disabled": false,
+    "anchored_rows": 0,
+    "solve_budget": 5,
+    "solves_spent": 2,
+    "solves_by_role": {
+      "R1": 1,
+      "R2": 1,
+      "R3": 0,
+      "R4": 0
+    },
+    "n_state_solves": 2,
+    "n_tangent_solves": 12,
+    "solve_events": [
+      {
+        "role": "R1",
+        "k": 2,
+        "note": "E2 noise streak",
+        "delta_a": 0.0,
+        "level": 0,
+        "valid": true,
+        "c": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "role": "R2",
+        "k": 2,
+        "note": "E1 lost race",
+        "delta_a": 0.0,
+        "level": 0,
+        "valid": true,
+        "c": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  }
+}
+
+======================================================================================================================
+case                  status                         cert anch      bound        chi      eta_g solv  R1/R2/R3     sec
+----------------------------------------------------------------------------------------------------------------------
+case4_wave_spline     certification_futile             no    -  5.500e-03  5.500e-03  1.238e-08    2     1/1/0     735
+----------------------------------------------------------------------------------------------------------------------
+certified 0/1   solve events 2   wall 0.21 h
+======================================================================================================================
+[fork] S_c4w_w0_s2 arm on: {'case4': 'certification_futile'}  entries=1  recomputations=5  wall=774s

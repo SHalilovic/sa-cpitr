@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# outputs of reproduce.sh and of new runs (top level only)
+/results/
+/runs/
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+# Python >= 3.10
+torch>=2.0        # surrogate training and the field figures; CUDA recommended for the runs
+numpy>=1.24
+scipy>=1.10       # trust-region subproblem, reference solvers, B-splines
+matplotlib>=3.7
+pandas>=1.5       # tables and ablation figures
+# cyipopt is optional: if it is installed, the default subproblem solver becomes IPOPT.
+# The paper's runs used SciPy's trust-constr; to reproduce them, leave cyipopt out
+# or pass --inner_method trust-constr.

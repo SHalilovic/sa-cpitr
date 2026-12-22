@@ -1,0 +1,346 @@
+{
+ "rule": "Reference: the median over seeds 0-2 of eta_g and of eta_J at c0 of the offline-trained network at p = 4 and the September capacity (width 64, n_col 1024, 6000 epochs).  For p = 8 and p = 16 each grid configuration (seed 0) gets r = max(eta_g / eta_g_ref, eta_J / eta_J_ref) at c0.  The chosen configuration is the first in the grid order (cost order) with r <= 1; if none reaches r <= 1, the one with the smallest r (ties: the earlier in the grid order).  Measured times and the probe value eta_g after four refinement rounds are reported, not used.",
+ "reference": {
+  "p": 4,
+  "config": {
+   "width": 64,
+   "n_col": 1024,
+   "offline_epochs": 6000
+  },
+  "eta_g": 0.14231665024023296,
+  "eta_J": 0.21523944672321474,
+  "per_seed": [
+   {
+    "seed": 0,
+    "eta_g": 0.12836918638863912,
+    "eta_J": 0.16002711431486494
+   },
+   {
+    "seed": 1,
+    "eta_g": 0.15463637358647017,
+    "eta_J": 0.24715553294350623
+   },
+   {
+    "seed": 2,
+    "eta_g": 0.14231665024023296,
+    "eta_J": 0.21523944672321474
+   }
+  ]
+ },
+ "candidates": {
+  "8": [
+   {
+    "order": 0,
+    "job": "cal_p08_w64_n1024_e6000_s0",
+    "config": {
+     "width": 64,
+     "n_col": 1024,
+     "offline_epochs": 6000
+    },
+    "eta_g": 0.5770570133287463,
+    "eta_J": 0.6678798520468314,
+    "r_g": 4.0547399925073,
+    "r_J": 3.102962129918897,
+    "r": 4.0547399925073,
+    "eta_g_probe": 0.177115683404478,
+    "offline_seconds": 976.4079382419586,
+    "seconds_per_epoch": 0.16273465637365978,
+    "mem_gb_estimate": 3.13
+   },
+   {
+    "order": 1,
+    "job": "cal_p08_w64_n1024_e24000_s0",
+    "config": {
+     "width": 64,
+     "n_col": 1024,
+     "offline_epochs": 24000
+    },
+    "eta_g": 0.38624953771819515,
+    "eta_J": 0.6943958575540268,
+    "r_g": 2.714015099893085,
+    "r_J": 3.2261551872830214,
+    "r": 3.2261551872830214,
+    "eta_g_probe": 0.07955617061818084,
+    "offline_seconds": 3904.786115169525,
+    "seconds_per_epoch": 0.16269942146539687,
+    "mem_gb_estimate": 3.13
+   },
+   {
+    "order": 2,
+    "job": "cal_p08_w64_n4096_e6000_s0",
+    "config": {
+     "width": 64,
+     "n_col": 4096,
+     "offline_epochs": 6000
+    },
+    "eta_g": 0.5054372292534278,
+    "eta_J": 0.5711255588411914,
+    "r_g": 3.5514975120637047,
+    "r_J": 2.653442793762731,
+    "r": 3.5514975120637047,
+    "eta_g_probe": 0.1748286462066713,
+    "offline_seconds": 1502.8648805618286,
+    "seconds_per_epoch": 0.2504774800936381,
+    "mem_gb_estimate": 3.14
+   },
+   {
+    "order": 3,
+    "job": "cal_p08_w64_n4096_e24000_s0",
+    "config": {
+     "width": 64,
+     "n_col": 4096,
+     "offline_epochs": 24000
+    },
+    "eta_g": 0.2356018330268252,
+    "eta_J": 0.25166126272680434,
+    "r_g": 1.6554762399840444,
+    "r_J": 1.1692153392794487,
+    "r": 1.6554762399840444,
+    "eta_g_probe": 0.06427267709878472,
+    "offline_seconds": 5597.897365093231,
+    "seconds_per_epoch": 0.2332457235455513,
+    "mem_gb_estimate": 3.14
+   },
+   {
+    "order": 4,
+    "job": "cal_p08_w128_n1024_e6000_s0",
+    "config": {
+     "width": 128,
+     "n_col": 1024,
+     "offline_epochs": 6000
+    },
+    "eta_g": 0.42100881688524794,
+    "eta_J": 0.483059418489968,
+    "r_g": 2.9582541197714938,
+    "r_J": 2.244288516087639,
+    "r": 2.9582541197714938,
+    "eta_g_probe": 0.07305916622498727,
+    "offline_seconds": 1449.336993932724,
+    "seconds_per_epoch": 0.24155616565545399,
+    "mem_gb_estimate": 5.47
+   },
+   {
+    "order": 5,
+    "job": "cal_p08_w128_n1024_e24000_s0",
+    "config": {
+     "width": 128,
+     "n_col": 1024,
+     "offline_epochs": 24000
+    },
+    "eta_g": 0.23270748112217768,
+    "eta_J": 0.29307499818952853,
+    "r_g": 1.6351388311161303,
+    "r_J": 1.3616230790929589,
+    "r": 1.6351388311161303,
+    "eta_g_probe": 0.03192290234467534,
+    "offline_seconds": 5934.645946264267,
+    "seconds_per_epoch": 0.2472769144276778,
+    "mem_gb_estimate": 5.47
+   },
+   {
+    "order": 6,
+    "job": "cal_p08_w128_n4096_e6000_s0",
+    "config": {
+     "width": 128,
+     "n_col": 4096,
+     "offline_epochs": 6000
+    },
+    "eta_g": 0.3775080320606781,
+    "eta_J": 0.5386903796300253,
+    "r_g": 2.65259216980893,
+    "r_J": 2.5027493232815705,
+    "r": 2.65259216980893,
+    "eta_g_probe": 0.06423401883729124,
+    "offline_seconds": 3305.8379385471344,
+    "seconds_per_epoch": 0.5509729897578557,
+    "mem_gb_estimate": 5.48
+   },
+   {
+    "order": 7,
+    "job": "cal_p08_w128_n4096_e24000_s0",
+    "config": {
+     "width": 128,
+     "n_col": 4096,
+     "offline_epochs": 24000
+    },
+    "eta_g": 0.22179896464104656,
+    "eta_J": 0.442521254833245,
+    "r_g": 1.5584892158903831,
+    "r_J": 2.055948672839237,
+    "r": 2.055948672839237,
+    "eta_g_probe": 0.030749855469693298,
+    "offline_seconds": 10277.44612121582,
+    "seconds_per_epoch": 0.42822692171732585,
+    "mem_gb_estimate": 5.48
+   }
+  ],
+  "16": [
+   {
+    "order": 0,
+    "job": "cal_p16_w64_n1024_e6000_s0",
+    "config": {
+     "width": 64,
+     "n_col": 1024,
+     "offline_epochs": 6000
+    },
+    "eta_g": 4.655328554258815,
+    "eta_J": 5.183305073912461,
+    "r_g": 32.71106048660181,
+    "r_J": 24.081575904522214,
+    "r": 32.71106048660181,
+    "eta_g_probe": 1.246407656912015,
+    "offline_seconds": 1491.6117250919342,
+    "seconds_per_epoch": 0.24860195418198902,
+    "mem_gb_estimate": 5.47
+   },
+   {
+    "order": 1,
+    "job": "cal_p16_w64_n1024_e24000_s0",
+    "config": {
+     "width": 64,
+     "n_col": 1024,
+     "offline_epochs": 24000
+    },
+    "eta_g": 1.6953620350257084,
+    "eta_J": 2.709440524357901,
+    "r_g": 11.912604970422702,
+    "r_J": 12.588029590329146,
+    "r": 12.588029590329146,
+    "eta_g_probe": 0.49636282359297745,
+    "offline_seconds": 6731.379548549652,
+    "seconds_per_epoch": 0.2804741478562355,
+    "mem_gb_estimate": 5.47
+   },
+   {
+    "order": 2,
+    "job": "cal_p16_w64_n4096_e6000_s0",
+    "config": {
+     "width": 64,
+     "n_col": 4096,
+     "offline_epochs": 6000
+    },
+    "eta_g": 3.0488394854966696,
+    "eta_J": 2.8937174216854302,
+    "r_g": 21.422928942960475,
+    "r_J": 13.444177941074996,
+    "r": 21.422928942960475,
+    "eta_g_probe": 0.8338240551134832,
+    "offline_seconds": 2428.8681049346924,
+    "seconds_per_epoch": 0.40481135082244873,
+    "mem_gb_estimate": 5.48
+   },
+   {
+    "order": 3,
+    "job": "cal_p16_w64_n4096_e24000_s0",
+    "config": {
+     "width": 64,
+     "n_col": 4096,
+     "offline_epochs": 24000
+    },
+    "eta_g": 1.3188305220252856,
+    "eta_J": 1.5376431836963529,
+    "r_g": 9.26687439452149,
+    "r_J": 7.14387258983095,
+    "r": 9.26687439452149,
+    "eta_g_probe": 0.3795087340554986,
+    "offline_seconds": 10859.45839715004,
+    "seconds_per_epoch": 0.452477433214585,
+    "mem_gb_estimate": 5.48
+   },
+   {
+    "order": 4,
+    "job": "cal_p16_w128_n1024_e6000_s0",
+    "config": {
+     "width": 128,
+     "n_col": 1024,
+     "offline_epochs": 6000
+    },
+    "eta_g": 2.490698636668284,
+    "eta_J": 2.7916671017128096,
+    "r_g": 17.501104982895125,
+    "r_J": 12.970053325321587,
+    "r": 17.501104982895125,
+    "eta_g_probe": 0.5565730070588435,
+    "offline_seconds": 2847.896178483963,
+    "seconds_per_epoch": 0.4746493630806605,
+    "mem_gb_estimate": 10.13
+   },
+   {
+    "order": 5,
+    "job": "cal_p16_w128_n1024_e24000_s0",
+    "config": {
+     "width": 128,
+     "n_col": 1024,
+     "offline_epochs": 24000
+    },
+    "eta_g": 1.1370727538833547,
+    "eta_J": 1.5614043276441887,
+    "r_g": 7.989738038128049,
+    "r_J": 7.25426659199725,
+    "r": 7.989738038128049,
+    "eta_g_probe": 0.22731303445126905,
+    "offline_seconds": 12344.789208650589,
+    "seconds_per_epoch": 0.5143662170271078,
+    "mem_gb_estimate": 10.13
+   },
+   {
+    "order": 6,
+    "job": "cal_p16_w128_n4096_e6000_s0",
+    "config": {
+     "width": 128,
+     "n_col": 4096,
+     "offline_epochs": 6000
+    },
+    "eta_g": 1.7964577224621605,
+    "eta_J": 1.5867989955921962,
+    "r_g": 12.622962383036059,
+    "r_J": 7.37224992792667,
+    "r": 12.622962383036059,
+    "eta_g_probe": 0.4248074723330681,
+    "offline_seconds": 5290.673091173172,
+    "seconds_per_epoch": 0.881778848528862,
+    "mem_gb_estimate": 10.17
+   },
+   {
+    "order": 7,
+    "job": "cal_p16_w128_n4096_e24000_s0",
+    "config": {
+     "width": 128,
+     "n_col": 4096,
+     "offline_epochs": 24000
+    },
+    "eta_g": 0.8057482427027043,
+    "eta_J": 1.004235098861914,
+    "r_g": 5.661658290457141,
+    "r_J": 4.665664747565074,
+    "r": 5.661658290457141,
+    "eta_g_probe": 0.18938292228918074,
+    "offline_seconds": 24840.403963565826,
+    "seconds_per_epoch": 1.0350168318152428,
+    "mem_gb_estimate": 10.17
+   }
+  ]
+ },
+ "chosen": {
+  "8": {
+   "job": "cal_p08_w128_n1024_e24000_s0",
+   "config": {
+    "width": 128,
+    "n_col": 1024,
+    "offline_epochs": 24000
+   },
+   "r": 1.6351388311161303,
+   "target_reached": false
+  },
+  "16": {
+   "job": "cal_p16_w128_n4096_e24000_s0",
+   "config": {
+    "width": 128,
+    "n_col": 4096,
+    "offline_epochs": 24000
+   },
+   "r": 5.661658290457141,
+   "target_reached": false
+  }
+ }
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "SA-CPITR: code and run records"
+authors:
+  - family-names: Halilovic
+    given-names: Smajil
+    affiliation: Technical University of Munich
+  - family-names: Heinzel
+    given-names: Oliver
+    affiliation: Technical University of Munich
+license: MIT
+date-released: 2026-12-22
+preferred-citation:
+  type: article
+  title: "Certifying Physics-Informed Surrogates for PDE-Constrained Optimization"
+  authors:
+    - family-names: Halilovic
+      given-names: Smajil
+    - family-names: Heinzel
+      given-names: Oliver
+  year: 2026

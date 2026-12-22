@@ -1,0 +1,13 @@
+case,arm,status,centers,gate_stalls,steps_computed,accepted_steps,steps_from_stalled_center,accepted_from_stalled_center,of_which_true_descent_ok,min_rho_true_from_stalled,all_accepted_true_descent_ok,returned_point_truly_critical,certified
+C1,sa_cpitr,certified_critical,4,0,3,3,0,0,0,,True,True,True
+C1,cpitr,certified_critical,4,0,3,3,0,0,0,,True,True,True
+C2,sa_cpitr,certified_critical_anchored,5,2,4,4,1,1,1,1.004425479995226,True,True,True
+C2,cpitr,gap_target_reached,8,5,4,4,1,1,1,1.004425479995226,True,True,False
+C3,sa_cpitr,certified_critical,3,1,2,2,0,0,0,,True,True,True
+C3,cpitr,certified_critical,3,1,2,2,0,0,0,,True,True,True
+C4,sa_cpitr,certified_critical_anchored,3,3,2,2,2,2,2,0.9929474105685455,True,True,True
+C4,cpitr,max_iters,10,10,2,2,2,2,2,0.9929474105685455,True,True,False
+C5,sa_cpitr,certified_critical_anchored,4,4,3,3,3,3,3,1.0029105504415212,True,True,True
+C5,cpitr,certification_futile,9,9,5,3,5,3,3,1.0029105504415212,True,True,False
+C6,sa_cpitr,certified_critical,9,3,7,4,1,0,0,,True,False,True
+C6,cpitr,certified_critical,9,1,8,4,0,0,0,,True,False,True

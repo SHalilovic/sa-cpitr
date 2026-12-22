@@ -1,0 +1,7 @@
+cases,strategy,certified_after_check,solves_check,solves_c5_exact_set_confirmation,certified_after_repair,solves_check_plus_repair_tangent,solves_check_plus_repair_adjoint,n_cases
+C1-C5,frozen surrogate + terminal solver check,2,40,17,5,514,142,5
+C1-C5,solver-free CPITR + terminal solver check,5,40,17,5,40,40,5
+C1-C5,SA-CPITR (anchors in the run),5,33,17,5,33,,5
+C1-C6,frozen surrogate + terminal solver check,2,51,17,6,635,183,6
+C1-C6,solver-free CPITR + terminal solver check,5,51,17,6,84,67,6
+C1-C6,SA-CPITR (anchors in the run),6,34,17,6,34,,6

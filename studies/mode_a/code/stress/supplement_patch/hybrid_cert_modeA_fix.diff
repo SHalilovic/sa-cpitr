@@ -1,0 +1,81 @@
+--- supplementary_code/src/sa_cpitr/hybrid_cert.py (submitted)
++++ supplementary_code/src/sa_cpitr/hybrid_cert.py (revised: Mode A correction for the current surrogate)
+@@ -28,6 +28,7 @@
+ """
+ from __future__ import annotations
+ 
++import hashlib
+ import math
+ from dataclasses import dataclass, field
+ from typing import Callable, Dict, List, Optional
+@@ -370,6 +371,22 @@
+ 
+ 
+ # ------------------------------------------------------------- case wrapper
++def _net_fingerprint(net) -> str:
++    """SHA-256 over the network's state_dict (names, dtypes, shapes, values):
++    identifies the parameters for which the Mode A correction is current."""
++    h = hashlib.sha256()
++    sd = net.state_dict()
++    for name in sd:
++        t = sd[name]
++        a = t.detach().cpu().numpy() if hasattr(t, "detach") else np.asarray(t)
++        a = np.ascontiguousarray(a)
++        h.update(name.encode())
++        h.update(str(a.dtype).encode())
++        h.update(str(a.shape).encode())
++        h.update(a.tobytes())
++    return h.hexdigest()
++
++
+ class HybridCase:
+     """Wraps a PINN case: sharpened certificates + the mode-A model.
+ 
+@@ -438,16 +455,46 @@
+ 
+     # -- mode A ----------------------------------------------------------
+     def enter_mode_A(self, c_k, g_a, eta_g_h, g_theta) -> None:
++        # The model m^A of the paper uses the current surrogate in both
++        # terms, so its gradient at c_k is g_a.  The correction
++        # delta = g_a - g_theta(c_k) is therefore recomputed by
++        # _refresh_mode_A whenever certify() is called with network
++        # parameters other than those delta was computed for; g_theta may
++        # come from an earlier state of the network (the value dead zone
++        # enters after the refinement that follows a rejected step), so the
++        # first certify() after entry always recomputes it.
+         self.mode_A = dict(c_k=np.asarray(c_k, float).copy(),
++                           g_a=np.asarray(g_a, float).copy(),
+                            delta=np.asarray(g_a, float)
+                            - np.asarray(g_theta, float),
+-                           eta_g_h=float(eta_g_h))
++                           eta_g_h=float(eta_g_h),
++                           delta_for=None,
++                           delta_by_fp={})
+ 
+     def leave_mode_A(self) -> None:
+         self.mode_A = None
+ 
++    def _refresh_mode_A(self, net, args) -> None:
++        """delta = g_a - g_theta(c_a) for the parameters of the network
++        certify() is called with: one surrogate certificate at c_a, no PDE
++        solve, reused for parameters already met in this Mode A episode
++        (the loop alternates between the network and the candidate).
++        Unchanged parameters give the same delta bit for bit."""
++        mA = self.mode_A
++        fp = _net_fingerprint(net)
++        if mA["delta_for"] == fp:
++            return
++        if fp not in mA["delta_by_fp"]:
++            g_th = np.asarray(self._case.certify(net, mA["c_k"], args)["g"],
++                              float)
++            mA["delta_by_fp"][fp] = mA["g_a"] - g_th
++        mA["delta"] = mA["delta_by_fp"][fp]
++        mA["delta_for"] = fp
++
+     # -- the wrapped certificate ------------------------------------------
+     def certify(self, net, c, args):
++        if self.mode_A is not None:
++            self._refresh_mode_A(net, args)
+         cert = dict(self._case.certify(net, c, args))
+         cert["J_theta"] = float(cert["J"])
+         cert["anchored"] = False

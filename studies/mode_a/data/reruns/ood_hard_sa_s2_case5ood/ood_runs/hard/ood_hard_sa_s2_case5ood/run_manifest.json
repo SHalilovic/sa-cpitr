@@ -1,0 +1,83 @@
+{
+ "run": "ood_hard_sa_s2_case5ood",
+ "role": "rerun",
+ "driver": "ood",
+ "argv": [
+  "--cases",
+  "case5ood",
+  "--solve_budget",
+  "5",
+  "--seed",
+  "2",
+  "--train_rad",
+  "0.03",
+  "--max_iters",
+  "9",
+  "--max_hours",
+  "0"
+ ],
+ "submitted_command": "python src/run_ood.py --cases case5ood --outdir runs/ood/hard/ood_hard_sa_s2_case5ood --solve_budget 5 --seed 2 --train_rad 0.03 --max_iters 20 --max_hours 3 (stopped by the box after 9 iterations)",
+ "revised_files": {
+  "src/sa_cpitr/hybrid_cert.py": {
+   "submitted_sha256": "c5d124e5495c117e1de5bab68436cb88cbaa024d467f8b2a2cb0796d191ee440",
+   "revised_sha256": "c18afc4c2e5c9e6b409b219a9c1f0d5d102a80293533ddd4f0f4b2e2908be2bf",
+   "change": "fix revision 2: Mode A correction for the current network"
+  },
+  "src/sa_cpitr/run_hybrid.py": {
+   "submitted_sha256": "6cc14eee36ea09b6189b76f84766e13bfe765785b4d7a2aaf8fe031a2a0b733f",
+   "revised_sha256": "aba434de34fe9d2e79950d33fc47830ddafcd3c41beba4e84c189544d2542acd",
+   "change": "futility count after Mode A entries; anchored terminal test at Mode A entries"
+  }
+ },
+ "python": "3.12.3",
+ "torch": "2.7.0a0+79aa17489c.nv25.04",
+ "numpy": "1.26.4",
+ "cuda": "12.9",
+ "cuda_available": true,
+ "gpu": "NVIDIA RTX 6000 Ada Generation",
+ "deterministic": {
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "use_deterministic_algorithms": true
+ },
+ "threads": 4,
+ "code_sha256": {
+  "case1_poisson2d.py": "a903024a2d22e5449fa66e454ca97bd71526049660795ff738e5f95db0707d6b",
+  "case2_heat1d.py": "6a2f748effce71bb5aa99cd8e32ff0fe82edbbce0f2247935264ce27d892d943",
+  "case2_heat1d_ood.py": "652b502c52ca6ad4a412e85e61de89cfee571406743f51228ec986d76959e448",
+  "case3_semilinear1d.py": "eb490e692911cfa129be6b31e2eee64425b15f3fabd0100570d7b7748b330cb9",
+  "case4_wave_spline.py": "1aba91ef4bbebebfca6586a04f11f4a359fe1839317667a7b5639767e8916477",
+  "case5_burgers_budget.py": "3872997eabc041cba375061bfbb6faf1a909421d5284881dc8d5310d889d9862",
+  "case5_burgers_budget_gap.py": "182d69a2c32fa4361ef1756c377f9cae3f9de85049c97a3590e3fe2c5f81a99c",
+  "case5_burgers_ood.py": "bc5c8b47a8cec15f645693b057a27d3caa7b5e4e78cb7fd869f7b7493c334337",
+  "case6_state_constraint.py": "0256036553b7e5d3a93777d4a2954073b3f2064a26f8a53f99e3f60d31bb788e",
+  "cpitr_core.py": "4f49c71d0d42f6260cd39763ade7401c4b6fc9bdd53284b55d0f5bee9c2c0dbd",
+  "run_campaign.py": "b84d621f8d4bcc96a83ee4a2de81e23ad08fbfd20e086e48bd5d7721fd1340d8",
+  "run_ood.py": "adc4015c2cec45eff0e6eaf3ee6458eb2dcecc940bef2656a6694630ea6f446c",
+  "sa_cpitr/__init__.py": "f9fcb224715925ff70a4790636767858dd0dbc090e6765ad6f4a28e24bf09ebe",
+  "sa_cpitr/case_config.py": "cce9f33347b3f8014d7fad4228d012e9664b78a778881b2e96e7ed43df0b30d8",
+  "sa_cpitr/hybrid_cert.py": "c18afc4c2e5c9e6b409b219a9c1f0d5d102a80293533ddd4f0f4b2e2908be2bf",
+  "sa_cpitr/ledger.py": "395c859965c31a46a028d72614099a7d082ad559b53ee94202d83dcb35a56cb5",
+  "sa_cpitr/probes.py": "fb1869def798bc3f4c4f45aff101d89d2258b3851ff9206925a04ea1b236776e",
+  "sa_cpitr/run_hybrid.py": "aba434de34fe9d2e79950d33fc47830ddafcd3c41beba4e84c189544d2542acd",
+  "solvers/__init__.py": "98821db517a04bbb46958b898771c9ed3f28a4573de418f1994469a76ed74640",
+  "solvers/anchors.py": "ea4b3742d842774139f064c1f32612162bb01a9b7fab0d762a44e86acb9d680f",
+  "solvers/basis.py": "643b579856555d328b3966f603bf29c5ae1ed74ae9fbd71c3e5b5a20dee62651",
+  "solvers/cases.py": "e8123276f4ac6cda3902d23656ac8f10035571ee4399444f0acdc2d3f137f6be",
+  "solvers/reference_optima.py": "4d558c065273346e59c48f344b8876d70059b0c7b36710f7fcf3dbdce3d21f7a",
+  "solvers/splines.py": "1fbcd5b69ab730a3448ed9bdda2869fa535f6e95a5df36fba42a985462a7c867",
+  "solvers/reference_optima.json": "42c6a6a64d6c0154f9b990afd20129cc475f75bcd1ddec8566b17c40cda5d1ff"
+ },
+ "start": "2026-11-15 19:55:45",
+ "wall_seconds": 21998.38651251793,
+ "end": "2026-11-16 02:02:23",
+ "modules_loaded": {
+  "sa_cpitr.run_hybrid": "<root>/supplementary_code_revised/src/sa_cpitr/run_hybrid.py",
+  "sa_cpitr.hybrid_cert": "<root>/supplementary_code_revised/src/sa_cpitr/hybrid_cert.py"
+ },
+ "modules_from_revised_src": true,
+ "status": {
+  "case5ood": "max_iters"
+ }
+}

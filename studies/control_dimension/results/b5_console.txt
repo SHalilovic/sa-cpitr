@@ -1,0 +1,27 @@
+capacity selection (tar): {"rule": "Reference: the median over seeds 0-2 of eta_g and of eta_J at c0 of the offline-trained network at p = 4 and the September capacity (width 64, n_col 1024, 6000 epochs).  For p = 8 and p = 16 each grid configuration (seed 0) gets r = max(eta_g / eta_g_ref, eta_J / eta_J_ref) at c0.  The chosen configuration is the first in the grid order (cost order) with r <= 1; if none reaches r <= 1, t
+checks: 6 jobs, all pass: True
+  cap_p08_base_s0    inputs 37/37 width 128 n_col 1024 epochs 24000 anchored 0/0 skipped 0 11.70 h
+  cap_p08_base_s1    inputs 37/37 width 128 n_col 1024 epochs 24000 anchored 0/0 skipped 0 12.67 h
+  cap_p08_base_s2    inputs 37/37 width 128 n_col 1024 epochs 24000 anchored 0/0 skipped 0 10.84 h
+  cap_p08_sa_s0      inputs 37/37 width 128 n_col 1024 epochs 24000 anchored 53/109 skipped 0 10.20 h
+  cap_p08_sa_s1      inputs 37/37 width 128 n_col 1024 epochs 24000 anchored 50/112 skipped 0 10.25 h
+  cap_p08_sa_s2      inputs 37/37 width 128 n_col 1024 epochs 24000 anchored 14/14 skipped 0 7.10 h
+
+run                certified certifying reported  exact_chi  events(R1/R2/R3) pde iters acc  R1
+cap_p08_base_s0              False      nan    4.418    0.102  0(0/0/0)    0   10   4  
+cap_p08_base_s1              False      nan    5.355    2.288  0(0/0/0)    0   10   3  
+cap_p08_base_s2              False      nan    3.839    0.027  0(0/0/0)    0   10   4  
+cap_p08_sa_s0                True     0.102    0.249    0.102  2(1/0/1)   10    7   5  58x
+cap_p08_sa_s1                True     0.022    0.152    0.022  2(1/0/1)   10    7   5  55x
+cap_p08_sa_s2                True     0.027    0.505    0.027  1(0/0/1)    9    5   5  
+p08_base_s0 (campaign)       False      nan   32.398   21.605  0(0/0/0)    0   10   3  
+p08_base_s1 (campaign)       False      nan   14.553    0.244  0(0/0/0)    0   10   4  
+p08_base_s2 (campaign)       False      nan   19.356    8.670  0(0/0/0)    0    9   3  
+fix_p08_sa_s0 (campaign)     True     0.250    0.654    0.250  2(1/0/1)   10    7   5  
+fix_p08_sa_s1 (campaign)     True     0.548    1.196    0.548  2(1/0/1)   10    7   5  
+fix_p08_sa_s2 (campaign)     False      nan    8.670    8.670  3(2/1/0)   11   10   3  
+
+audit: 49 rows (both arms), violations 0; max |J_th-J|/eta_J 0.642, max |chi-chi_exact|/eta_g 0.022
+pair {'sa': 'cap_p08_sa_s0', 'base': 'cap_p08_base_s0', 'rows_sa': 7, 'rows_base': 10, 'first_differing_row': 5, 'columns': 'Delta;J_th;curv;eta_J;eta_J_cand;eta_g;kappa_s;res;rho;rho_raw', 'first_row_after_a_solve_sa': 5}
+pair {'sa': 'cap_p08_sa_s1', 'base': 'cap_p08_base_s1', 'rows_sa': 7, 'rows_base': 10, 'first_differing_row': 5, 'columns': 'J_th;accepted;c1;c2;c3;c4;c5;c6;c7;c8', 'first_row_after_a_solve_sa': 5}
+pair {'sa': 'cap_p08_sa_s2', 'base': 'cap_p08_base_s2', 'rows_sa': 5, 'rows_base': 10, 'first_differing_row': 4, 'columns': 'J_th;accepted;chi;eta_J;eta_g;mode;res;sa_anchored;sa_event;sa_solves', 'first_row_after_a_solve_sa': 4}

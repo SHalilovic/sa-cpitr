@@ -1,0 +1,4 @@
+sa,base,rows_sa,rows_base,first_differing_row,columns,first_row_after_a_solve_sa
+cap_p08_sa_s0,cap_p08_base_s0,7,10,5,Delta;J_th;curv;eta_J;eta_J_cand;eta_g;kappa_s;res;rho;rho_raw,5
+cap_p08_sa_s1,cap_p08_base_s1,7,10,5,J_th;accepted;c1;c2;c3;c4;c5;c6;c7;c8,5
+cap_p08_sa_s2,cap_p08_base_s2,5,10,4,J_th;accepted;chi;eta_J;eta_g;mode;res;sa_anchored;sa_event;sa_solves,4

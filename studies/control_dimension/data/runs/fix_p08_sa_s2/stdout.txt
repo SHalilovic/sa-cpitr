@@ -1,0 +1,401 @@
+
+==============================================================================
+  job fix_p08_sa_s2  (fix)  c2p_heat1d_pmodes  p=8  budget=5  seed=2  width=64  n_col=1024  offline_epochs=6000  max_iters=10
+  source: flags[--diff,--p]  set_defaults[-]  ctor(p)
+==============================================================================
+[cfg] case=c2p_heat1d_pmodes p=8 device=cuda outdir=<root>/psweep_v2/runs/fix_p08_sa_s2/run/c2p_heat1d_pmodes
+[SA] budget=5 roles=['R1', 'R2', 'R3'] triggers=['E1', 'E2', 'E3', 'E4'] theta=0.5 solver=c2p_heat1d level=0 constants={'D': 0.1, 'p': 8.0}
+[c2p] p=8, D=0.1, width=64, A*_1=5, A*_p=0.625
+[net] width=64 depth=4 trainable parameters=13,249
+[offline] training parametric PINN ...
+  [offline] ep     0  loss 6.634e+01
+  [offline] ep   500  loss 3.813e+01
+  [offline] ep  1000  loss 1.849e+01
+  [offline] ep  1500  loss 1.165e+01
+  [offline] ep  2000  loss 1.122e+01
+  [offline] ep  2500  loss 7.528e+00
+  [offline] ep  3000  loss 7.826e+00
+  [offline] ep  3500  loss 5.817e+00
+  [offline] ep  4000  loss 7.866e+00
+  [offline] ep  4500  loss 5.475e+00
+  [offline] ep  5000  loss 5.293e+00
+  [offline] ep  5500  loss 3.947e+00
+[nlp] inner solver: requested=auto -> ladder=['trust-constr', 'SLSQP']  (cyipopt not installed)
+      [k=0] grad-gate round 1/10: eta_g=2.492e-01 target=1.063e-02 deficit=23.4 S=1.000e+00  (228s)
+      [k=0] grad-gate round 2/10: eta_g=2.246e-01 target=1.061e-02 deficit=21.2 S=1.000e+00  (472s)
+      [k=0] grad-gate round 3/10: eta_g=1.942e-01 target=1.065e-02 deficit=18.2 S=1.000e+00  (737s)
+      [k=0] grad-gate round 4/10: eta_g=1.813e-01 target=1.063e-02 deficit=17.0 S=1.000e+00  (982s)
+      [k=0] grad-gate round 5/10: eta_g=1.697e-01 target=1.065e-02 deficit=15.9 S=1.000e+00  (1230s)
+      [k=0] grad-gate round 6/10: eta_g=1.625e-01 target=1.063e-02 deficit=15.3 S=1.000e+00  (1461s)
+      [k=0] grad-gate round 7/10: eta_g=1.557e-01 target=1.064e-02 deficit=14.6 S=1.000e+00  (1691s)
+      [k=0] grad-gate round 8/10: eta_g=1.527e-01 target=1.065e-02 deficit=14.3 S=1.000e+00  (1949s)
+      [k=0] grad-gate round 9/10: eta_g=1.474e-01 target=1.063e-02 deficit=13.9 S=1.000e+00  (2211s)
+      [k=0] grad-gate round 10/10: eta_g=1.401e-01 target=1.063e-02 deficit=13.2 S=1.000e+00  (2438s)
+[k= 0] |c|=  3.3580 D=2.00e+00 chi=6.801e-01 eta_g=1.225e-01 rho= 0.935 acc=1 mode=tr solves=0 (3787.7s)
+      [k=1] grad-gate round 1/10: eta_g=1.003e-01 target=8.010e-03 deficit=12.5 S=1.000e+00  (206s)
+      [k=1] grad-gate round 2/10: eta_g=9.652e-02 target=8.009e-03 deficit=12.1 S=1.000e+00  (435s)
+      [k=1] grad-gate round 3/10: eta_g=9.295e-02 target=8.009e-03 deficit=11.6 S=1.000e+00  (645s)
+      [k=1] grad-gate round 4/10: eta_g=9.104e-02 target=8.008e-03 deficit=11.4 S=1.000e+00  (859s)
+      [k=1] grad-gate round 5/10: eta_g=9.042e-02 target=8.010e-03 deficit=11.3 S=1.000e+00  (1066s)
+      [k=1] grad-gate round 6/10: eta_g=8.624e-02 target=8.009e-03 deficit=10.8 S=1.000e+00  (1293s)
+      [k=1] grad-gate round 7/10: eta_g=8.675e-02 target=8.017e-03 deficit=10.8 S=1.000e+00  (1505s)
+      [k=1] grad-gate round 8/10: eta_g=8.432e-02 target=8.005e-03 deficit=10.5 S=1.000e+00  (1707s)
+      [k=1] grad-gate round 9/10: eta_g=8.104e-02 target=8.010e-03 deficit=10.1 S=1.000e+00  (1932s)
+      [k=1] grad-gate round 10/10: eta_g=7.985e-02 target=8.011e-03 deficit=10.0 S=1.000e+00  (2137s)
+[k= 1] |c|=  4.9201 D=4.00e+00 chi=5.127e-01 eta_g=7.985e-02 rho= 0.976 acc=1 mode=tr solves=0 (2367.0s)
+      [k=2] grad-gate round 1/10: eta_g=3.291e-02 target=2.855e-03 deficit=11.5 S=1.000e+00  (227s)
+      [k=2] grad-gate round 2/10: eta_g=3.067e-02 target=2.854e-03 deficit=10.7 S=1.000e+00  (438s)
+      [k=2] grad-gate round 3/10: eta_g=2.948e-02 target=2.855e-03 deficit=10.3 S=1.000e+00  (650s)
+      [k=2] grad-gate round 4/10: eta_g=2.873e-02 target=2.856e-03 deficit=10.1 S=1.000e+00  (877s)
+      [k=2] grad-gate round 5/10: eta_g=2.847e-02 target=2.853e-03 deficit=10.0 S=1.000e+00  (1098s)
+      [k=2] grad-gate round 6/10: eta_g=2.725e-02 target=2.854e-03 deficit=9.5 S=1.000e+00  (1326s)
+      [k=2] grad-gate round 7/10: eta_g=2.721e-02 target=2.859e-03 deficit=9.5 S=1.000e+00  (1555s)
+      [k=2] grad-gate round 8/10: eta_g=2.688e-02 target=2.854e-03 deficit=9.4 S=1.000e+00  (1778s)
+      [k=2] grad-gate round 9/10: eta_g=2.576e-02 target=2.855e-03 deficit=9.0 S=1.000e+00  (2004s)
+      [k=2] grad-gate round 10/10: eta_g=2.539e-02 target=2.855e-03 deficit=8.9 S=1.000e+00  (2235s)
+[k= 2] |c|=  6.1836 D=8.00e+00 chi=1.827e-01 eta_g=2.539e-02 rho= 0.971 acc=1 mode=tr solves=0 (2568.8s)
+      [k=3] grad-gate round 1/10: eta_g=4.228e-03 target=1.387e-05 deficit=304.9 S=1.000e+00  (224s)
+      [k=3] grad-gate round 2/10: eta_g=3.781e-03 target=1.249e-05 deficit=302.8 S=1.000e+00  (449s)
+      [k=3] grad-gate round 3/10: eta_g=3.699e-03 target=1.283e-05 deficit=288.3 S=1.000e+00  (660s)
+      [k=3] grad-gate round 4/10: eta_g=3.325e-03 target=1.321e-05 deficit=251.6 S=1.000e+00  (888s)
+      [k=3] grad-gate round 5/10: eta_g=3.170e-03 target=1.376e-05 deficit=230.3 S=1.000e+00  (1095s)
+      [k=3] grad-gate round 6/10: eta_g=3.110e-03 target=1.319e-05 deficit=235.7 S=1.000e+00  (1322s)
+      [k=3] grad-gate round 7/10: eta_g=3.262e-03 target=1.334e-05 deficit=244.5 S=1.000e+00  (1536s)
+      [k=3] grad-gate round 8/10: eta_g=3.110e-03 target=1.298e-05 deficit=239.5 S=1.000e+00  (1753s)
+      [k=3] grad-gate round 9/10: eta_g=2.961e-03 target=1.291e-05 deficit=229.4 S=1.000e+00  (1973s)
+      [k=3] grad-gate round 10/10: eta_g=2.978e-03 target=1.438e-05 deficit=207.1 S=1.000e+00  (2197s)
+[k= 3] |c|=  6.1836 D=8.00e+00 chi=9.203e-04 eta_g=2.441e-03 rho=-10.317 acc=0 mode=tr solves=0 (7792.9s)
+      [k=4] grad-gate round 1/10: eta_g=2.474e-03 target=1.331e-05 deficit=185.9 S=1.000e+00  (238s)
+      [k=4] grad-gate round 2/10: eta_g=2.288e-03 target=1.318e-05 deficit=173.6 S=1.000e+00  (474s)
+      [k=4] grad-gate round 3/10: eta_g=2.336e-03 target=1.334e-05 deficit=175.1 S=1.000e+00  (722s)
+      [k=4] grad-gate round 4/10: eta_g=2.104e-03 target=1.382e-05 deficit=152.3 S=1.000e+00  (964s)
+      [k=4] grad-gate round 5/10: eta_g=2.126e-03 target=1.369e-05 deficit=155.3 S=1.000e+00  (1190s)
+      [k=4] grad-gate round 6/10: eta_g=2.153e-03 target=1.303e-05 deficit=165.2 S=1.000e+00  (1429s)
+      [k=4] grad-gate round 7/10: eta_g=2.060e-03 target=1.293e-05 deficit=159.3 S=1.000e+00  (1670s)
+      [k=4] grad-gate round 8/10: eta_g=2.145e-03 target=1.297e-05 deficit=165.4 S=1.000e+00  (1906s)
+      [k=4] grad-gate round 9/10: eta_g=2.079e-03 target=1.359e-05 deficit=152.9 S=1.000e+00  (2147s)
+      [k=4] grad-gate round 10/10: eta_g=2.109e-03 target=1.377e-05 deficit=153.2 S=1.000e+00  (2392s)
+      [SA] E2 noise streak -> R1 recentering scheduled
+[k= 4] |c|=  6.1836 D=8.00e+00 chi=8.813e-04 eta_g=1.786e-03 rho=-7.009 acc=0 mode=tr solves=0 (7561.4s)
+      [SA] R1 solve at k=5: delta_a=1.691e-10 valid=True (budget 4 left)
+      [SA] R1 sharpened eta_J 1.544e-05 -> 1.625e-07
+      [k=5] grad-gate round 1/10: eta_g=1.808e-03 target=1.335e-05 deficit=135.4 S=1.000e+00  (224s)
+      [k=5] grad-gate round 2/10: eta_g=1.796e-03 target=1.362e-05 deficit=131.8 S=1.000e+00  (434s)
+      [k=5] grad-gate round 3/10: eta_g=1.739e-03 target=1.310e-05 deficit=132.8 S=1.000e+00  (654s)
+      [k=5] grad-gate round 4/10: eta_g=1.812e-03 target=1.331e-05 deficit=136.2 S=1.000e+00  (882s)
+      [k=5] grad-gate round 5/10: eta_g=1.719e-03 target=1.348e-05 deficit=127.5 S=1.000e+00  (1092s)
+      [k=5] grad-gate round 6/10: eta_g=1.652e-03 target=1.356e-05 deficit=121.8 S=1.000e+00  (1310s)
+      [k=5] grad-gate round 7/10: eta_g=1.679e-03 target=1.338e-05 deficit=125.4 S=1.000e+00  (1542s)
+      [k=5] grad-gate round 8/10: eta_g=1.650e-03 target=1.391e-05 deficit=118.7 S=1.000e+00  (1752s)
+      [k=5] grad-gate round 9/10: eta_g=1.643e-03 target=1.365e-05 deficit=120.4 S=1.000e+00  (1966s)
+      [k=5] grad-gate round 10/10: eta_g=1.636e-03 target=1.294e-05 deficit=126.5 S=1.000e+00  (2205s)
+      [SA] E2 noise streak -> R1 recentering scheduled
+[k= 5] |c|=  6.1836 D=8.00e+00 chi=8.282e-04 eta_g=1.465e-03 rho=-1.910 acc=0 mode=tr solves=1 (6907.0s)
+      [SA] R1 solve at k=6: delta_a=1.691e-10 valid=True (budget 3 left)
+      [SA] R1 gain discipline FAILED at k=6: eta_J 1.435e-07 -> 1.435e-07 (needed <= 0.5x).  R1 disabled at this control; refining the solver mesh.
+      [SA] solver mesh escalated to level 1: {'nq': 180}
+      [k=6] grad-gate round 1/10: eta_g=1.468e-03 target=1.388e-05 deficit=105.8 S=1.000e+00  (183s)
+      [k=6] grad-gate round 2/10: eta_g=1.518e-03 target=1.366e-05 deficit=111.1 S=1.000e+00  (378s)
+      [k=6] grad-gate round 3/10: eta_g=1.472e-03 target=1.369e-05 deficit=107.5 S=1.000e+00  (592s)
+      [k=6] grad-gate round 4/10: eta_g=1.487e-03 target=1.326e-05 deficit=112.1 S=1.000e+00  (791s)
+      [k=6] grad-gate round 5/10: eta_g=1.451e-03 target=1.395e-05 deficit=104.0 S=1.000e+00  (995s)
+      [k=6] grad-gate round 6/10: eta_g=1.477e-03 target=1.337e-05 deficit=110.5 S=1.000e+00  (1195s)
+      [k=6] grad-gate round 7/10: eta_g=1.430e-03 target=1.370e-05 deficit=104.4 S=1.000e+00  (1417s)
+      [k=6] grad-gate round 8/10: eta_g=1.454e-03 target=1.328e-05 deficit=109.5 S=1.000e+00  (1624s)
+      [k=6] grad-gate round 9/10: eta_g=1.369e-03 target=1.319e-05 deficit=103.8 S=1.000e+00  (1835s)
+      [k=6] grad-gate round 10/10: eta_g=1.435e-03 target=1.368e-05 deficit=104.9 S=1.000e+00  (2050s)
+[k= 6] |c|=  6.1836 D=4.00e+00 chi=8.758e-04 eta_g=1.354e-03 rho=-4.593 acc=0 mode=tr solves=2 (7050.9s)
+      [k=7] grad-gate round 1/10: eta_g=1.262e-03 target=1.335e-05 deficit=94.5 S=1.000e+00  (218s)
+      [k=7] grad-gate round 2/10: eta_g=1.376e-03 target=1.459e-05 deficit=94.3 S=1.000e+00  (413s)
+      [k=7] grad-gate round 3/10: eta_g=1.265e-03 target=1.372e-05 deficit=92.2 S=1.000e+00  (643s)
+      [k=7] grad-gate round 4/10: eta_g=1.273e-03 target=1.379e-05 deficit=92.3 S=1.000e+00  (864s)
+      [k=7] grad-gate round 5/10: eta_g=1.283e-03 target=1.357e-05 deficit=94.6 S=1.000e+00  (1045s)
+      [k=7] grad-gate round 6/10: eta_g=1.306e-03 target=1.331e-05 deficit=98.2 S=1.000e+00  (1283s)
+      [k=7] grad-gate round 7/10: eta_g=1.212e-03 target=1.350e-05 deficit=89.8 S=1.000e+00  (1504s)
+      [k=7] grad-gate round 8/10: eta_g=1.291e-03 target=1.347e-05 deficit=95.8 S=1.000e+00  (1702s)
+      [k=7] grad-gate round 9/10: eta_g=1.242e-03 target=1.367e-05 deficit=90.8 S=1.000e+00  (1935s)
+      [k=7] grad-gate round 10/10: eta_g=1.228e-03 target=1.361e-05 deficit=90.2 S=1.000e+00  (2151s)
+[k= 7] |c|=  6.1836 D=4.00e+00 chi=8.708e-04 eta_g=1.128e-03 rho=-3.524 acc=0 mode=tr solves=2 (6377.3s)
+      [k=8] grad-gate round 1/10: eta_g=1.184e-03 target=1.351e-05 deficit=87.7 S=1.000e+00  (186s)
+      [k=8] grad-gate round 2/10: eta_g=1.257e-03 target=1.394e-05 deficit=90.2 S=1.000e+00  (360s)
+      [k=8] grad-gate round 3/10: eta_g=1.193e-03 target=1.460e-05 deficit=81.7 S=1.000e+00  (554s)
+      [k=8] grad-gate round 4/10: eta_g=1.172e-03 target=1.334e-05 deficit=87.9 S=1.000e+00  (722s)
+      [k=8] grad-gate round 5/10: eta_g=1.205e-03 target=1.358e-05 deficit=88.7 S=1.000e+00  (892s)
+      [k=8] grad-gate round 6/10: eta_g=1.179e-03 target=1.277e-05 deficit=92.3 S=1.000e+00  (1084s)
+      [k=8] grad-gate round 7/10: eta_g=1.168e-03 target=1.353e-05 deficit=86.4 S=1.000e+00  (1267s)
+      [k=8] grad-gate round 8/10: eta_g=1.147e-03 target=1.195e-05 deficit=95.9 S=1.000e+00  (1440s)
+      [k=8] grad-gate round 9/10: eta_g=1.122e-03 target=1.337e-05 deficit=84.0 S=1.000e+00  (1617s)
+      [k=8] grad-gate round 10/10: eta_g=1.153e-03 target=1.389e-05 deficit=83.0 S=1.000e+00  (1801s)
+[k= 8] |c|=  6.1836 D=4.00e+00 chi=8.887e-04 eta_g=1.064e-03 rho=-3.226 acc=0 mode=tr solves=2 (5226.2s)
+      [k=9] grad-gate round 1/10: eta_g=1.151e-03 target=1.489e-05 deficit=77.3 S=1.000e+00  (152s)
+      [k=9] grad-gate round 2/10: eta_g=1.162e-03 target=1.351e-05 deficit=86.0 S=1.000e+00  (270s)
+      [k=9] grad-gate round 3/10: eta_g=1.089e-03 target=1.345e-05 deficit=81.0 S=1.000e+00  (403s)
+      [k=9] grad-gate round 4/10: eta_g=1.075e-03 target=1.334e-05 deficit=80.6 S=1.000e+00  (560s)
+      [k=9] grad-gate round 5/10: eta_g=1.073e-03 target=1.397e-05 deficit=76.8 S=1.000e+00  (694s)
+      [k=9] grad-gate round 6/10: eta_g=1.124e-03 target=1.347e-05 deficit=83.4 S=1.000e+00  (827s)
+      [k=9] grad-gate round 7/10: eta_g=1.086e-03 target=1.361e-05 deficit=79.8 S=1.000e+00  (966s)
+      [k=9] grad-gate round 8/10: eta_g=1.147e-03 target=1.360e-05 deficit=84.3 S=1.000e+00  (1070s)
+      [k=9] grad-gate round 9/10: eta_g=1.093e-03 target=1.179e-05 deficit=92.7 S=1.000e+00  (1157s)
+      [k=9] grad-gate round 10/10: eta_g=1.077e-03 target=1.342e-05 deficit=80.3 S=1.000e+00  (1263s)
+      [SA] R2 solve at k=9: delta_a=9.412e-11 valid=True (budget 2 left)
+      [SA] consistency OK at k=9: ||g_theta-g_a||=8.788e-06 <= eta_g+eta_g^h=1.077e-03
+      [SA] budget-first (futility): R2 -> MODE A, eta_g 1.077e-03 -> 6.345e-11
+[k= 9] |c|=  6.1836 D=4.00e+00 chi=8.670e-04 eta_g=6.345e-11 rho=-0.718 acc=0 mode=modeA solves=3 (2523.7s)
+{
+  "case": "c2p_heat1d_pmodes",
+  "p": 8,
+  "status": "max_iters",
+  "terminal_certificate": false,
+  "terminal_certificate_anchored": false,
+  "terminal_certificate_relative": false,
+  "gates_held_all_iters": false,
+  "gate_stall_iters": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "certified_run": false,
+  "c_final": [
+    5.004963611761305,
+    2.504959441423037,
+    1.6711985089132821,
+    1.239897769078405,
+    0.9878111215210932,
+    0.827424883477294,
+    0.725912233697477,
+    0.6281076504953157
+  ],
+  "terminal_bound": 0.0008670164818679882,
+  "best_certified_bound": 0.0008670164818679882,
+  "best_iter": 9,
+  "best_point": [
+    5.004963611761305,
+    2.504959441423037,
+    1.6711985089132821,
+    1.239897769078405,
+    0.9878111215210932,
+    0.827424883477294,
+    0.725912233697477,
+    0.6281076504953157
+  ],
+  "returned_iterate": "terminal",
+  "returned_bound": 0.0008670164818679882,
+  "terminal_point": [
+    5.004963611761305,
+    2.504959441423037,
+    1.6711985089132821,
+    1.239897769078405,
+    0.9878111215210932,
+    0.827424883477294,
+    0.725912233697477,
+    0.6281076504953157
+  ],
+  "eta_g_final": 6.34453683614515e-11,
+  "eta_J_final": 5.653811760014052e-07,
+  "chi_final": 0.0008670164184226199,
+  "n_parameters": 13249,
+  "width": 64,
+  "depth": 4,
+  "eta_g_floor": 6.34453683614515e-11,
+  "eta_J_floor": 9.22422886309383e-08,
+  "chi_min": 0.0008282326658373133,
+  "offline_seconds": 1029.1497189998627,
+  "eta_g_probe": 6.34453683614515e-11,
+  "gate_scale_mode": "abs",
+  "gate_scale_S_final": 1.0,
+  "gate_scale_source": "abs",
+  "inner_method_resolved": "trust-constr",
+  "pred_zero_iters": [],
+  "inner_fallback_iters": [],
+  "terminal_refine_iters": [],
+  "eta_g_required": 0.0,
+  "noise_reject_iters": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+  ],
+  "delta_min_effective": 0.0001,
+  "delta_final": 4.0,
+  "control_basis": "sin(k pi x), k=1..p: orthogonal but not normalized, as in case 2",
+  "optimality_gap": {
+    "mu_hat": -0.016318767147536627,
+    "L_hat": 0.18594733473985342,
+    "lambda_min_H_theta": 0.0002446886889691958,
+    "lambda_max_H_theta": 0.16938387890334794,
+    "E_spectral": 0.016563455836505484,
+    "E_frobenius": 0.017330584113979735,
+    "hessian_constant": true,
+    "gap_certified": false,
+    "reason": "mu_hat <= 0: surrogate not accurate enough (||E||_2 >= lambda_min(H_theta)) or Hessian not positive definite"
+  },
+  "iters": 10,
+  "accepts": 3,
+  "wall_seconds": 53192.11217093468,
+  "seed": 2,
+  "offline_scale": 1.0,
+  "frozen_surrogate": false,
+  "e1_guard": "race",
+  "abstain_policy": "budget_first",
+  "ej_policy": "demand",
+  "r1_gain_expect": 0.05,
+  "abstained_with_budget": null,
+  "e2_suppressed_iters": [],
+  "budget_first_events": [
+    {
+      "k": 9,
+      "reason": "futility",
+      "role": "R2",
+      "outcome": "mode_A",
+      "eta_g_h": 6.34453683614515e-11
+    }
+  ],
+  "kappa_hat": {
+    "kappa_C_max": 0.0,
+    "kappa_s_max": 0.16335108099557083,
+    "kappa_hat": 0.16335108099557083
+  },
+  "constants": {
+    "eta1": 0.1,
+    "eta2": 0.75,
+    "kappa_g": 0.015625,
+    "kappa_J": 0.03125,
+    "tol": 0.0001
+  },
+  "validation": {
+    "A_final": [
+      5.004963611761305,
+      2.504959441423037,
+      1.6711985089132821,
+      1.239897769078405,
+      0.9878111215210932,
+      0.827424883477294,
+      0.725912233697477,
+      0.6281076504953157
+    ],
+    "A_true_opt": [
+      5.0,
+      2.5,
+      1.6666666666666667,
+      1.25,
+      1.0,
+      0.8333333333333334,
+      0.7142857142857143,
+      0.625
+    ],
+    "p_modes": 8,
+    "abs_A_error": 0.02236376864920041,
+    "J_true": 3.0348440043028364e-06,
+    "true_state_L2Q": 0.00011263682192747261,
+    "certified_state_L2Q": 0.0016686690038391896,
+    "effectivity": 14.814595931281278
+  },
+  "sa": {
+    "enabled": true,
+    "roles": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "triggers": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "gain_theta": 0.5,
+    "solver_case": "c2p_heat1d",
+    "solver_level": 1,
+    "mode_A_iters": [
+      9
+    ],
+    "r3_attempts": [],
+    "r3_when": "shortfall",
+    "r3_patience": 1,
+    "consistency": {
+      "checked": true,
+      "ok": true,
+      "gap": 8.788061984543852e-06,
+      "allowed": 0.001076983070936408,
+      "action": "none"
+    },
+    "anchors_disabled": false,
+    "anchored_rows": 2,
+    "solve_budget": 5,
+    "solves_spent": 3,
+    "solves_by_role": {
+      "R1": 2,
+      "R2": 1,
+      "R3": 0,
+      "R4": 0
+    },
+    "n_state_solves": 3,
+    "n_tangent_solves": 8,
+    "solve_events": [
+      {
+        "role": "R1",
+        "k": 5,
+        "note": "E2 noise streak",
+        "delta_a": 1.69107103725548e-10,
+        "level": 0,
+        "valid": true,
+        "c": [
+          5.004963611761305,
+          2.504959441423037,
+          1.6711985089132821,
+          1.239897769078405,
+          0.9878111215210932,
+          0.827424883477294,
+          0.725912233697477,
+          0.6281076504953157
+        ]
+      },
+      {
+        "role": "R1",
+        "k": 6,
+        "note": "E2 noise streak",
+        "delta_a": 1.69107103725548e-10,
+        "level": 0,
+        "valid": true,
+        "c": [
+          5.004963611761305,
+          2.504959441423037,
+          1.6711985089132821,
+          1.239897769078405,
+          0.9878111215210932,
+          0.827424883477294,
+          0.725912233697477,
+          0.6281076504953157
+        ]
+      },
+      {
+        "role": "R2",
+        "k": 9,
+        "note": "budget-first (futility)",
+        "delta_a": 9.412265667805276e-11,
+        "level": 1,
+        "valid": true,
+        "c": [
+          5.004963611761305,
+          2.504959441423037,
+          1.6711985089132821,
+          1.239897769078405,
+          0.9878111215210932,
+          0.827424883477294,
+          0.725912233697477,
+          0.6281076504953157
+        ]
+      }
+    ]
+  }
+}
+[psweep] fix_p08_sa_s2: status=max_iters  anchored certificates: 102 of 147 requests, 0 not evaluated  loop from the revised src: True  wall=53591s

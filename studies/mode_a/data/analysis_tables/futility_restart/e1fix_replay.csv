@@ -1,0 +1,14 @@
+fixture,arm,base,prediction,rows_earlier,rows_rerun,first_differing_row,differing_columns,first_differing_row_without_labels,differing_columns_without_labels,entries_earlier,entries_rerun,records_identical,replay_ok,k_first_changed_entry,records_up_to_it_identical,rows_before_it_identical,label_rows,labels_only_at_E1_rows,records_identical_except_rows_hash
+A_c2ood_norefine_s0,off,stress,identical,7,7,,,,,k4:futility;k4:dead zone,k4:budget-first (futility);k4:budget-first (value dead zone),True,True,,,,,,
+A_c2ood_norefine_s2,off,stress,may change,8,8,,,,,k4:futility;k5:dead zone,k4:budget-first (futility);k5:budget-first (value dead zone),,True,5,True,True,,,
+A_c2w_tol2e-5_s1,on,stress,identical,8,8,,,,,k6:dead zone,k6:budget-first (value dead zone),True,True,,,,,,
+C_e1_c4w_s0,off,stress,may change,20,20,17,J_th;curv;eta_J;eta_J_cand;eta_g;kappa_s;res;rho;rho_raw;sa_anchored;sa_event;sa_solves,17,J_th;curv;eta_J;eta_J_cand;eta_g;kappa_s;res;rho;rho_raw;sa_anchored;sa_event;sa_solves,k14:E1;k17:futility,k14:E1 lost race;k18:E1 lost race,,True,14,True,True,,,
+C_e1_c4w_s2,on,stress,identical except the mode labels of the E1 rows,20,20,9,mode;sa_mode,,,k9:E1;k13:E1,k9:E1 lost race;k13:E1 lost race,,True,,,,9;13,True,True
+D_e3_c4w_s0,on,stress,identical,17,17,,,,,k12:E3,k12:E3 stalled collapse,True,True,,,,,,
+R_c4w_w1_s0,on,regimeA,may change,12,15,12,(one run stopped),12,(one run stopped),k3:futility;k12:E1,k3:budget-first (futility);k12:E1 lost race,,True,12,True,True,,,
+S_c4w_w0_s0,off,regimeA,may change,6,8,6,(one run stopped),6,(one run stopped),k3:futility;k6:E1,k3:budget-first (futility);k6:E1 lost race,,True,6,True,True,,,
+S_c4w_w0_s2,on,regimeA,may change,2,14,2,(one run stopped),2,(one run stopped),k2:E1,k2:E1 lost race;k5:budget-first (futility);k9:budget-first (futility),,True,2,True,True,,,
+S_c4w_w0_s2,off,regimeA,may change,9,11,2,sa_event;sa_solves,2,sa_event;sa_solves,k2:E1;k2:futility;k7:futility,k2:E1 lost race;k7:budget-first (futility);k9:budget-first (futility),,True,2,True,True,,,
+S_c4w_w0_s3,on,regimeA,may change,2,15,2,(one run stopped),2,(one run stopped),k2:E1,k2:E1 lost race;k5:budget-first (futility);k9:budget-first (futility);k12:budget-first (futility),,True,2,True,True,,,
+S_c4w_w0_s3,off,regimeA,may change,4,11,2,sa_event;sa_solves,2,sa_event;sa_solves,k2:E1;k2:futility,k2:E1 lost race;k4:budget-first (futility);k7:E1 lost race,,True,2,True,True,,,
+fork1_bad_c5_s1,off,stress,may change,18,20,7,sa_event;sa_solves,7,sa_event;sa_solves,k4:futility;k7:E1;k7:futility,k4:budget-first (futility);k7:E1 lost race;k18:E1 lost race,,True,7,True,True,,,

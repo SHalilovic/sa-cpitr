@@ -1,0 +1,31 @@
+--- a/src/sa_cpitr/run_hybrid.py
++++ b/src/sa_cpitr/run_hybrid.py
+@@ -823,6 +823,11 @@
+                 chi = criticality(case, c_k, c["g"], Delta, args)
+                 S, S_src = gate_scale(c, args, curv_max)
+                 stall = c["eta_g"] > gate_thr(chi, Delta, S)
++                # the anchor replaced the gradient certificate whose deficit
++                # the futility count tracks: restart the count (as after a
++                # budget-first solve) and log this iteration in its new mode
++                streak = 0
++                mode = "tr" if case.mode_A is None else "modeA"
+ 
+         dmin_eff = effective_delta_min(args, case, c_k)
+         if Delta < dmin_eff:
+@@ -839,6 +844,7 @@
+                     case.enter_mode_A(c_k, g_a, eg_h, c["g"])
+                     mode_A_iters.append(k)
+                     Delta = max(min(args.delta0, 100 * dmin_eff), 10 * dmin_eff)
++                    streak = 0          # new gradient certificate: restart the futility count
+                     print(f"      [SA] E3 stalled collapse -> MODE A and "
+                           f"radius restart to {Delta:.3e}", flush=True)
+                     rows.append(_row_sa(k, c_k, Delta, c, chi, float("nan"),
+@@ -1037,6 +1043,8 @@
+                 break
+             if bf is not None:
+                 dead_zone_streak = 0
++                if bf["role"] == "R2":      # mode A entry: restart the futility count
++                    streak = 0
+                 print(f"      [SA] dead zone: {bf['role']} spent, continuing",
+                       flush=True)
+             else:

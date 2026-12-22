@@ -1,0 +1,694 @@
+{
+ "tol": 0.0001,
+ "platform": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "cpu_count": 2
+ },
+ "records": [
+  {
+   "case": "case1",
+   "arm": "frozen",
+   "status": "frozen_surrogate_stop_uncertified",
+   "c": [
+    7.4882314674135655
+   ],
+   "surrogate_bound": 2.780644376876512e-05,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.01176853258643451,
+   "grid": {
+    "chi": 1.5101943336759405e-05,
+    "eta_g": 1.418612342986973e-18,
+    "bound": 1.5101943336760823e-05,
+    "J": 8.886385613998661e-08,
+    "eta_J": 1.6694985585960483e-20
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 1.5101943336759405e-05,
+   "exact": {
+    "chi": 1.5101943336759405e-05,
+    "eta_g": 0.0,
+    "bound": 1.5101943336759405e-05,
+    "method": "single-mode modal solution is exact (residual identically zero); all norms analytic"
+   },
+   "terminal_check_solves": 2,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case1",
+   "arm": "cpitr",
+   "status": "certified_critical",
+   "c": [
+    7.468809599094083
+   ],
+   "surrogate_bound": 4.1583469249304694e-05,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.03119040090591696,
+   "grid": {
+    "chi": 4.002501277700077e-05,
+    "eta_g": 8.200345563234164e-19,
+    "bound": 4.002501277700159e-05,
+    "J": 6.241980973907606e-07,
+    "eta_J": 2.557720656843308e-20
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 4.002501277700077e-05,
+   "exact": {
+    "chi": 4.002501277700077e-05,
+    "eta_g": 0.0,
+    "bound": 4.002501277700077e-05,
+    "method": "single-mode modal solution is exact (residual identically zero); all norms analytic"
+   },
+   "terminal_check_solves": 2,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case1",
+   "arm": "sa_cpitr",
+   "status": "certified_critical",
+   "c": [
+    7.468809599094083
+   ],
+   "surrogate_bound": 4.1583469249304694e-05,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.03119040090591696,
+   "grid": {
+    "chi": 4.002501277700077e-05,
+    "eta_g": 8.200345563234164e-19,
+    "bound": 4.002501277700159e-05,
+    "J": 6.241980973907606e-07,
+    "eta_J": 2.557720656843308e-20
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 4.002501277700077e-05,
+   "exact": {
+    "chi": 4.002501277700077e-05,
+    "eta_g": 0.0,
+    "bound": 4.002501277700077e-05,
+    "method": "single-mode modal solution is exact (residual identically zero); all norms analytic"
+   },
+   "terminal_check_solves": 2,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case2",
+   "arm": "frozen",
+   "status": "frozen_surrogate_stop_uncertified",
+   "c": [
+    5.052454588911084,
+    1.985406413235768
+   ],
+   "surrogate_bound": 0.027190360952156753,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.054446824902521646,
+   "grid": {
+    "chi": 0.00890868603385634,
+    "eta_g": 3.245126996827217e-13,
+    "bound": 0.008908686034180853,
+    "J": 0.00023744117551520975,
+    "eta_J": 1.5306002393639197e-14
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 0.00890868603385634,
+   "exact": {
+    "chi": 0.00890868603385634,
+    "eta_g": 3.0054380001369697e-13,
+    "bound": 0.008908686034156885,
+    "method": "quintic splines in t x sine modes; 8-point Gauss per spline piece (exact to degree 15; integrands degree <= 10); x-integrals analytic"
+   },
+   "terminal_check_solves": 3,
+   "terminal_check_passes": false
+  },
+  {
+   "case": "case2",
+   "arm": "cpitr",
+   "status": "gap_target_reached",
+   "c": [
+    4.999995332262274,
+    1.9999715937853486
+   ],
+   "surrogate_bound": 0.00017734728136461196,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 2.8789467433869255e-05,
+   "grid": {
+    "chi": 1.3939943215102331e-06,
+    "eta_g": 2.954715855090036e-13,
+    "bound": 1.3939946169818186e-06,
+    "J": 1.814891091041953e-11,
+    "eta_J": 3.88577987040808e-18
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 1.3939943215102331e-06,
+   "exact": {
+    "chi": 1.3939943215102331e-06,
+    "eta_g": 2.9071989004610674e-13,
+    "bound": 1.3939946122301232e-06,
+    "method": "quintic splines in t x sine modes; 8-point Gauss per spline piece (exact to degree 15; integrands degree <= 10); x-integrals analytic"
+   },
+   "terminal_check_solves": 3,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case2",
+   "arm": "sa_cpitr",
+   "status": "certified_critical_anchored",
+   "c": [
+    4.999995332262274,
+    1.9999715937853486
+   ],
+   "surrogate_bound": 1.1336878564890641e-05,
+   "sa_solves_in_run": 3,
+   "dist_to_ref": 2.8789467433869255e-05,
+   "grid": {
+    "chi": 1.3939943215102331e-06,
+    "eta_g": 2.954715855090036e-13,
+    "bound": 1.3939946169818186e-06,
+    "J": 1.814891091041953e-11,
+    "eta_J": 3.88577987040808e-18
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 1.3939943215102331e-06,
+   "exact": {
+    "chi": 1.3939943215102331e-06,
+    "eta_g": 2.9071989004610674e-13,
+    "bound": 1.3939946122301232e-06,
+    "method": "quintic splines in t x sine modes; 8-point Gauss per spline piece (exact to degree 15; integrands degree <= 10); x-integrals analytic"
+   },
+   "terminal_check_solves": 3,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case3",
+   "arm": "frozen",
+   "status": "frozen_surrogate_stop_uncertified",
+   "c": [
+    0.7066586792406606,
+    0.0037609360062072278,
+    -0.0016685250031869795,
+    0.0008016540555627522
+   ],
+   "surrogate_bound": 0.0009495417256342178,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.0042178146595507,
+   "grid": {
+    "chi": 4.4516206396503416e-05,
+    "eta_g": 2.1898785409745872e-17,
+    "bound": 4.451620639652532e-05,
+    "J": 0.004938359665225428,
+    "eta_J": 5.198256519409758e-18
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 4.4516206396502684e-05,
+   "exact": {
+    "chi": 4.4516206396502135e-05,
+    "eta_g": 2.1823812360612873e-17,
+    "bound": 4.451620639652396e-05,
+    "method": "48-mode sine Galerkin solution; v^3 and v^2 w expanded exactly by a discrete sine transform (M=2048 > 3N); all norms by Parseval"
+   },
+   "terminal_check_solves": 5,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case3",
+   "arm": "cpitr",
+   "status": "certified_critical",
+   "c": [
+    0.7062908769479225,
+    0.0024324433197465893,
+    -3.1459252116182035e-05,
+    3.3561162456229905e-05
+   ],
+   "surrogate_bound": 3.4444080712651864e-05,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.002444226150175059,
+   "grid": {
+    "chi": 2.628697767269809e-05,
+    "eta_g": 2.4477447773083363e-17,
+    "bound": 2.6286977672722567e-05,
+    "J": 0.0049382978754424515,
+    "eta_J": 6.7222746699567734e-18
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 2.6286977672697237e-05,
+   "exact": {
+    "chi": 2.6286977672688645e-05,
+    "eta_g": 2.4510033356065087e-17,
+    "bound": 2.6286977672713155e-05,
+    "method": "48-mode sine Galerkin solution; v^3 and v^2 w expanded exactly by a discrete sine transform (M=2048 > 3N); all norms by Parseval"
+   },
+   "terminal_check_solves": 5,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case3",
+   "arm": "sa_cpitr",
+   "status": "certified_critical",
+   "c": [
+    0.7062908769479225,
+    0.0024324433197465893,
+    -3.1459252116182035e-05,
+    3.3561162456229905e-05
+   ],
+   "surrogate_bound": 3.4444080712651864e-05,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.002444226150175059,
+   "grid": {
+    "chi": 2.628697767269809e-05,
+    "eta_g": 2.4477447773083363e-17,
+    "bound": 2.6286977672722567e-05,
+    "J": 0.0049382978754424515,
+    "eta_J": 6.7222746699567734e-18
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 2.6286977672697237e-05,
+   "exact": {
+    "chi": 2.6286977672688645e-05,
+    "eta_g": 2.4510033356065087e-17,
+    "bound": 2.6286977672713155e-05,
+    "method": "48-mode sine Galerkin solution; v^3 and v^2 w expanded exactly by a discrete sine transform (M=2048 > 3N); all norms by Parseval"
+   },
+   "terminal_check_solves": 5,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case4",
+   "arm": "frozen",
+   "status": "frozen_surrogate_stop_uncertified",
+   "c": [
+    0.00625196338790788,
+    0.07082931769020613,
+    0.21973572710968012,
+    0.4584586933142842,
+    0.6053517829084933,
+    0.6584413978728396,
+    0.6527118577123266,
+    0.5484423706233645,
+    0.39147173719906214,
+    0.19346291056317752,
+    0.03383822744079708,
+    -0.00037254848255954815
+   ],
+   "surrogate_bound": 0.008717193408716706,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.11397326097457793,
+   "grid": {
+    "chi": 0.001383564187940016,
+    "eta_g": 1.007297579706181e-08,
+    "bound": 0.001383574260915813,
+    "J": 0.0015830769082703776,
+    "eta_J": 3.986300132379168e-10
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 0.0013835641879488161,
+   "exact": {
+    "chi": 0.001383564187940016,
+    "eta_g": 1.0075412546558686e-08,
+    "bound": 0.0013835742633525627,
+    "method": "quintic spline q(t); rho = q''+om^2 q - g(t) exact polynomial per piece (union of spline breakpoints and control knots); int|rho| by exact root splitting; terminal norms analytic"
+   },
+   "terminal_check_solves": 13,
+   "terminal_check_passes": false
+  },
+  {
+   "case": "case4",
+   "arm": "cpitr",
+   "status": "max_iters",
+   "c": [
+    0.01870368313556114,
+    0.09483176380005402,
+    0.21372210957620283,
+    0.45435281286558377,
+    0.6065782713957699,
+    0.6963379653609447,
+    0.6806311333988149,
+    0.6150895144197891,
+    0.46072890075884376,
+    0.21973279512287291,
+    0.07343774625642124,
+    0.025616946196385246
+   ],
+   "surrogate_bound": 0.00013845731934571963,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.030600575637087533,
+   "grid": {
+    "chi": 3.622044459806068e-05,
+    "eta_g": 6.260175898604542e-09,
+    "bound": 3.622670477395929e-05,
+    "J": 0.0015254116366964282,
+    "eta_J": 1.8473463649393007e-10
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 3.622044460785151e-05,
+   "exact": {
+    "chi": 3.622044459806068e-05,
+    "eta_g": 6.257461634595452e-09,
+    "bound": 3.622670205969528e-05,
+    "method": "quintic spline q(t); rho = q''+om^2 q - g(t) exact polynomial per piece (union of spline breakpoints and control knots); int|rho| by exact root splitting; terminal norms analytic"
+   },
+   "terminal_check_solves": 13,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case4",
+   "arm": "sa_cpitr",
+   "status": "certified_critical_anchored",
+   "c": [
+    0.01870368313556114,
+    0.09483176380005402,
+    0.21372210957620283,
+    0.45435281286558377,
+    0.6065782713957699,
+    0.6963379653609447,
+    0.6806311333988149,
+    0.6150895144197891,
+    0.46072890075884376,
+    0.21973279512287291,
+    0.07343774625642124,
+    0.025616946196385246
+   ],
+   "surrogate_bound": 5.7165493129184364e-05,
+   "sa_solves_in_run": 13,
+   "dist_to_ref": 0.030600575637087533,
+   "grid": {
+    "chi": 3.622044459806068e-05,
+    "eta_g": 6.260175898604542e-09,
+    "bound": 3.622670477395929e-05,
+    "J": 0.0015254116366964282,
+    "eta_J": 1.8473463649393007e-10
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": 3.622044460785151e-05,
+   "exact": {
+    "chi": 3.622044459806068e-05,
+    "eta_g": 6.257461634595452e-09,
+    "bound": 3.622670205969528e-05,
+    "method": "quintic spline q(t); rho = q''+om^2 q - g(t) exact polynomial per piece (union of spline breakpoints and control knots); int|rho| by exact root splitting; terminal norms analytic"
+   },
+   "terminal_check_solves": 13,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case5",
+   "arm": "frozen",
+   "status": "frozen_surrogate_stop_uncertified",
+   "c": [
+    -0.3317187732612466,
+    -0.5373196863977887,
+    -0.5922171065613001,
+    -0.4138432636755339,
+    -0.013120792325427053,
+    0.2996922854465993,
+    0.4872591569220766,
+    0.5466076376856496,
+    0.5489278084539505,
+    0.41540283800593714,
+    0.23278727925862638,
+    -0.07375403734401079,
+    -0.45900676217782943,
+    -0.5759829494948446,
+    -0.5366172122259869,
+    -0.29859908696488613
+   ],
+   "surrogate_bound": 0.015422242507194171,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.051202395912466996,
+   "grid": {
+    "chi": 0.00019527551947014736,
+    "eta_g": 3.548695448462101e-07,
+    "bound": 0.00019563038901499358,
+    "J": 0.009667015601277506,
+    "eta_J": 1.5282245079317965e-08
+   },
+   "infeas_solver_set": 1.9553368355371657e-05,
+   "chi_true_groundtruth": 0.00019527551947018387,
+   "c5_confirmation_solves": 17,
+   "c5_projected": {
+    "c_bar": [
+     -0.3317241816397222,
+     -0.5373305031547605,
+     -0.5922333316967412,
+     -0.4138648971894555,
+     -0.013142425839356257,
+     0.29967065193267606,
+     0.4872375234081537,
+     0.5465860041717225,
+     0.5489061749400235,
+     0.4153812044920142,
+     0.2327656457447031,
+     -0.07377567085793998,
+     -0.459028395691751,
+     -0.5759991746302857,
+     -0.5366280289829587,
+     -0.29860449534336175
+    ],
+    "dist": 7.415594963153596e-05,
+    "bound_exact_set": 0.00018100391211718435,
+    "chi_exact_set": 0.00018064897007771032,
+    "eta_g": 3.549420394740387e-07
+   },
+   "exact": {
+    "chi": 0.00019527551947014736,
+    "eta_g": 3.5492604768116216e-07,
+    "bound": 0.00019563044551782852,
+    "method": "quintic B-spline state/tangents; residuals degree 9 on the union of spline and control knots; 10-point Gauss per piece (exact to degree 19); sup norms by exact root finding; sine-times-spline integrals 12-point Gauss with printed remainder bound",
+    "bound_run_set": 0.00018070720732951852
+   },
+   "terminal_check_solves": 17,
+   "terminal_check_passes": false
+  },
+  {
+   "case": "case5",
+   "arm": "cpitr",
+   "status": "certification_futile",
+   "c": [
+    -0.31181580788456986,
+    -0.5322825545144375,
+    -0.577159766770369,
+    -0.40294682853762526,
+    -0.01047835488341779,
+    0.28615499354073476,
+    0.47378843329410186,
+    0.5581410387003863,
+    0.5511089814143142,
+    0.43070992387357915,
+    0.22027862552980845,
+    -0.07559004128683885,
+    -0.4496182771933489,
+    -0.6069971807828618,
+    -0.538757649426108,
+    -0.31881752405753544
+   ],
+   "surrogate_bound": 0.00022692976176722353,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.013905649772574573,
+   "grid": {
+    "chi": 8.926832160967715e-05,
+    "eta_g": 3.515930598924396e-07,
+    "bound": 8.961991466956959e-05,
+    "J": 0.009662744012252837,
+    "eta_J": 1.2700999273734501e-08
+   },
+   "infeas_solver_set": 1.9411444888608152e-05,
+   "chi_true_groundtruth": 8.926832160977481e-05,
+   "c5_confirmation_solves": 17,
+   "c5_projected": {
+    "c_bar": [
+     -0.3118211770076186,
+     -0.5322932927605553,
+     -0.5771758741395291,
+     -0.40296830502983894,
+     -0.010499831375639057,
+     0.28613351704851936,
+     0.4737669568018868,
+     0.5581195622081672,
+     0.551087504922095,
+     0.4306884473813641,
+     0.22025714903759308,
+     -0.07561151777906013,
+     -0.4496397536855626,
+     -0.6070132881520219,
+     -0.5387683876722258,
+     -0.31882289318058415
+    ],
+    "dist": 7.361770633447428e-05,
+    "bound_exact_set": 5.0820543650436766e-05,
+    "chi_exact_set": 5.046887851758475e-05,
+    "eta_g": 3.5166513285201503e-07
+   },
+   "exact": {
+    "chi": 8.926832160968535e-05,
+    "eta_g": 3.516491978832323e-07,
+    "bound": 8.961997080756858e-05,
+    "method": "quintic B-spline state/tangents; residuals degree 9 on the union of spline and control knots; 10-point Gauss per piece (exact to degree 19); sup norms by exact root finding; sine-times-spline integrals 12-point Gauss with printed remainder bound",
+    "bound_run_set": 5.036749459664452e-05
+   },
+   "terminal_check_solves": 17,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case5",
+   "arm": "sa_cpitr",
+   "status": "certified_critical_anchored",
+   "c": [
+    -0.31181580788456986,
+    -0.5322825545144375,
+    -0.577159766770369,
+    -0.40294682853762526,
+    -0.01047835488341779,
+    0.28615499354073476,
+    0.47378843329410186,
+    0.5581410387003863,
+    0.5511089814143142,
+    0.43070992387357915,
+    0.22027862552980845,
+    -0.07559004128683885,
+    -0.4496182771933489,
+    -0.6069971807828618,
+    -0.538757649426108,
+    -0.31881752405753544
+   ],
+   "surrogate_bound": 5.93117213478101e-05,
+   "sa_solves_in_run": 17,
+   "dist_to_ref": 0.013905649772574573,
+   "grid": {
+    "chi": 8.926832160967715e-05,
+    "eta_g": 3.515930598924396e-07,
+    "bound": 8.961991466956959e-05,
+    "J": 0.009662744012252837,
+    "eta_J": 1.2700999273734501e-08
+   },
+   "infeas_solver_set": 1.9411444888608152e-05,
+   "chi_true_groundtruth": 8.926832160977481e-05,
+   "c5_confirmation_solves": 17,
+   "c5_projected": {
+    "c_bar": [
+     -0.3118211770076186,
+     -0.5322932927605553,
+     -0.5771758741395291,
+     -0.40296830502983894,
+     -0.010499831375639057,
+     0.28613351704851936,
+     0.4737669568018868,
+     0.5581195622081672,
+     0.551087504922095,
+     0.4306884473813641,
+     0.22025714903759308,
+     -0.07561151777906013,
+     -0.4496397536855626,
+     -0.6070132881520219,
+     -0.5387683876722258,
+     -0.31882289318058415
+    ],
+    "dist": 7.361770633447428e-05,
+    "bound_exact_set": 5.0820543650436766e-05,
+    "chi_exact_set": 5.046887851758475e-05,
+    "eta_g": 3.5166513285201503e-07
+   },
+   "exact": {
+    "chi": 8.926832160968535e-05,
+    "eta_g": 3.516491978832323e-07,
+    "bound": 8.961997080756858e-05,
+    "method": "quintic B-spline state/tangents; residuals degree 9 on the union of spline and control knots; 10-point Gauss per piece (exact to degree 19); sup norms by exact root finding; sine-times-spline integrals 12-point Gauss with printed remainder bound",
+    "bound_run_set": 5.036749459664452e-05
+   },
+   "terminal_check_solves": 17,
+   "terminal_check_passes": true
+  },
+  {
+   "case": "case6",
+   "arm": "frozen",
+   "status": "frozen_surrogate_stop_uncertified",
+   "c": [
+    0.05745631182260661,
+    0.3458107977615351,
+    0.8491065130619774,
+    1.0241066199818647,
+    -0.07947476249860995,
+    -0.16511582988103593,
+    0.9569948996166968,
+    0.8540569569627742,
+    0.3583091987346355,
+    0.04862382331455211
+   ],
+   "surrogate_bound": 0.00032395878995295245,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.1979741256805973,
+   "grid": {
+    "chi": 0.002292992977057361,
+    "eta_g": 1.0857222127010487e-18,
+    "bound": 0.0022929929770573623,
+    "J": 0.0023141801007073763,
+    "eta_J": 6.8417855356976845e-19
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": null,
+   "terminal_check_solves": 11,
+   "terminal_check_passes": false
+  },
+  {
+   "case": "case6",
+   "arm": "cpitr",
+   "status": "certified_critical",
+   "c": [
+    0.055427448989343236,
+    0.3588780397749394,
+    0.8628986023021756,
+    1.0892845190662397,
+    -0.044793852421586365,
+    -0.04964334839696347,
+    1.0908114721956634,
+    0.8712749131366226,
+    0.3484748834456241,
+    0.06324325040469773
+   ],
+   "surrogate_bound": 2.7536541946045263e-05,
+   "sa_solves_in_run": 0,
+   "dist_to_ref": 0.014272815304041954,
+   "grid": {
+    "chi": 0.0020474424383742007,
+    "eta_g": 1.0313767113082228e-18,
+    "bound": 0.0020474424383742015,
+    "J": 0.0019499794526822787,
+    "eta_J": 6.397994767975e-19
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": null,
+   "terminal_check_solves": 11,
+   "terminal_check_passes": false
+  },
+  {
+   "case": "case6",
+   "arm": "sa_cpitr",
+   "status": "certified_critical",
+   "c": [
+    0.05555338989870787,
+    0.358787415328476,
+    0.8629990276267526,
+    1.0893225156293473,
+    -0.045008675926096545,
+    -0.04977144134750643,
+    1.0908534476253477,
+    0.871285625355722,
+    0.3485328580410466,
+    0.06325381443587247
+   ],
+   "surrogate_bound": 8.044494704568413e-05,
+   "sa_solves_in_run": 1,
+   "dist_to_ref": 0.014047925552046866,
+   "grid": {
+    "chi": 0.0020476238534205375,
+    "eta_g": 1.0346897860138478e-18,
+    "bound": 0.0020476238534205384,
+    "J": 0.0019502697993921082,
+    "eta_J": 6.451426014592558e-19
+   },
+   "infeas_solver_set": 0.0,
+   "chi_true_groundtruth": null,
+   "terminal_check_solves": 11,
+   "terminal_check_passes": false
+  }
+ ]
+}

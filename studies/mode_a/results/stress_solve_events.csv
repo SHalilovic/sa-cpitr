@@ -1,0 +1,98 @@
+fixture,arm,role,k,note,level,valid
+A_c2ood_norefine_s0,on,R2,4,budget-first (futility),0,True
+A_c2ood_norefine_s0,off,R2,4,budget-first (futility),0,True
+A_c2ood_norefine_s0,off,R2,4,budget-first (value dead zone),0,True
+A_c2ood_norefine_s0,off,R1,7,E2 noise streak,0,True
+A_c2ood_norefine_s1,on,R2,4,budget-first (futility),0,True
+A_c2ood_norefine_s1,off,R2,4,budget-first (futility),0,True
+A_c2ood_norefine_s1,off,R2,4,budget-first (value dead zone),0,True
+A_c2ood_norefine_s1,off,R1,7,E2 noise streak,0,True
+A_c2ood_norefine_s2,on,R2,4,budget-first (futility),0,True
+A_c2ood_norefine_s2,off,R2,4,budget-first (futility),0,True
+A_c2ood_norefine_s2,off,R1,5,E2 noise streak,0,True
+A_c2ood_norefine_s2,off,R2,5,budget-first (value dead zone),1,True
+A_c2ood_weak_s0,on,R3,4,E4 terminal shortfall,0,True
+A_c2ood_weak_s0,off,R3,4,E4 terminal shortfall,0,True
+A_c2ood_weak_s1,on,R3,4,E4 terminal shortfall,0,True
+A_c2ood_weak_s1,off,R3,4,E4 terminal shortfall,0,True
+A_c2ood_weak_s2,on,R1,5,E2 noise streak,0,True
+A_c2ood_weak_s2,on,R3,6,E4 terminal shortfall,0,True
+A_c2ood_weak_s2,off,R1,5,E2 noise streak,0,True
+A_c2ood_weak_s2,off,R3,6,E4 terminal shortfall,0,True
+A_c2w_tol2e-5_s0,on,R2,7,budget-first (value dead zone),0,True
+A_c2w_tol2e-5_s0,off,R2,7,budget-first (value dead zone),0,True
+A_c2w_tol2e-5_s1,on,R2,6,budget-first (value dead zone),0,True
+A_c2w_tol2e-5_s1,off,R2,6,budget-first (value dead zone),0,True
+A_c2w_tol2e-5_s2,on,R3,5,E4 terminal shortfall,0,True
+A_c2w_tol2e-5_s2,off,R3,5,E4 terminal shortfall,0,True
+B_c5_s1_tol6.5e-5,on,R2,5,budget-first (futility),0,True
+B_c5_s1_tol6.5e-5,on,R1,6,E2 noise streak,0,True
+B_c5_s1_tol6.5e-5,off,R2,5,budget-first (futility),0,True
+B_c5_s1_tol6.5e-5,off,R1,6,E2 noise streak,0,True
+B_c5_s1_tol6.5e-5,off,R2,6,budget-first (value dead zone),1,True
+B_c5_s3_tol5.65e-5,on,R2,5,budget-first (futility),0,True
+B_c5_s3_tol5.65e-5,on,R1,6,E2 noise streak,0,True
+B_c5_s3_tol5.65e-5,off,R2,5,budget-first (futility),0,True
+B_c5_s3_tol5.65e-5,off,R1,6,E2 noise streak,0,True
+B_c5_s3_tol5.65e-5,off,R2,6,budget-first (value dead zone),1,True
+C_e1_c4w_s0,on,R1,10,E2 noise streak,0,True
+C_e1_c4w_s0,on,R1,14,E2 noise streak,0,True
+C_e1_c4w_s0,on,R2,14,E1 lost race,0,True
+C_e1_c4w_s0,on,R1,15,E2 noise streak,0,True
+C_e1_c4w_s0,off,R1,10,E2 noise streak,0,True
+C_e1_c4w_s0,off,R1,14,E2 noise streak,0,True
+C_e1_c4w_s0,off,R2,14,E1 lost race,0,True
+C_e1_c4w_s0,off,R1,15,E2 noise streak,0,True
+C_e1_c4w_s0,off,R2,17,budget-first (futility),1,True
+C_e1_c4w_s1,on,R1,5,E2 noise streak,0,True
+C_e1_c4w_s1,on,R1,6,E2 noise streak,0,True
+C_e1_c4w_s1,on,R2,7,budget-first (futility),1,True
+C_e1_c4w_s1,on,R1,11,E2 noise streak,1,True
+C_e1_c4w_s1,on,R1,14,E2 noise streak,1,True
+C_e1_c4w_s1,off,R1,5,E2 noise streak,0,True
+C_e1_c4w_s1,off,R1,6,E2 noise streak,0,True
+C_e1_c4w_s1,off,R2,7,budget-first (futility),1,True
+C_e1_c4w_s1,off,R1,12,E2 noise streak,1,True
+C_e1_c4w_s1,off,R1,15,E2 noise streak,1,True
+C_e1_c4w_s2,on,R1,9,E2 noise streak,0,True
+C_e1_c4w_s2,on,R2,9,E1 lost race,0,True
+C_e1_c4w_s2,on,R1,12,E2 noise streak,0,True
+C_e1_c4w_s2,on,R1,13,E2 noise streak,0,True
+C_e1_c4w_s2,on,R2,13,E1 lost race,1,True
+C_e1_c4w_s2,off,R1,9,E2 noise streak,0,True
+C_e1_c4w_s2,off,R2,9,E1 lost race,0,True
+C_e1_c4w_s2,off,R1,12,E2 noise streak,0,True
+C_e1_c4w_s2,off,R1,13,E2 noise streak,0,True
+C_e1_c4w_s2,off,R2,13,E1 lost race,1,True
+D_e3_c4w_s0,on,R1,10,E2 noise streak,0,True
+D_e3_c4w_s0,on,R2,12,E3 stalled collapse,0,True
+D_e3_c4w_s0,off,R1,10,E2 noise streak,0,True
+D_e3_c4w_s0,off,R2,12,E3 stalled collapse,0,True
+D_e3_c4w_s0,off,R1,18,E2 noise streak,0,True
+D_e3_c4w_s1,on,R1,5,E2 noise streak,0,True
+D_e3_c4w_s1,on,R1,6,E2 noise streak,0,True
+D_e3_c4w_s1,on,R1,12,E2 noise streak,1,True
+D_e3_c4w_s1,on,R1,13,E2 noise streak,1,True
+D_e3_c4w_s1,on,R2,14,E3 stalled collapse,2,True
+D_e3_c4w_s1,off,R1,5,E2 noise streak,0,True
+D_e3_c4w_s1,off,R1,6,E2 noise streak,0,True
+D_e3_c4w_s1,off,R1,12,E2 noise streak,1,True
+D_e3_c4w_s1,off,R1,13,E2 noise streak,1,True
+D_e3_c4w_s1,off,R2,14,E3 stalled collapse,2,True
+D_e3_c4w_s2,on,R1,9,E2 noise streak,0,True
+D_e3_c4w_s2,on,R1,12,E2 noise streak,0,True
+D_e3_c4w_s2,on,R1,13,E2 noise streak,0,True
+D_e3_c4w_s2,on,R2,14,E3 stalled collapse,1,True
+D_e3_c4w_s2,off,R1,9,E2 noise streak,0,True
+D_e3_c4w_s2,off,R1,12,E2 noise streak,0,True
+D_e3_c4w_s2,off,R1,13,E2 noise streak,0,True
+D_e3_c4w_s2,off,R2,14,E3 stalled collapse,1,True
+F_bad_c4_s2,on,R1,9,E2 noise streak,0,True
+F_bad_c4_s2,on,R2,9,budget-first (futility),0,True
+F_bad_c4_s2,on,R1,12,E2 noise streak,0,True
+F_bad_c4_s2,on,R1,13,E2 noise streak,0,True
+F_bad_c4_s2,on,R2,14,budget-first (futility),1,True
+F_std_c5_s1,on,R2,5,budget-first (futility),0,True
+F_std_c5_s1,on,R1,6,E2 noise streak,0,True
+F_std_c5_s3,on,R2,5,budget-first (futility),0,True
+F_std_c5_s3,on,R1,6,E2 noise streak,0,True

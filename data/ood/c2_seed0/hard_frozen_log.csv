@@ -1,0 +1,3 @@
+k,Delta,J_th,chi,eta_g,eta_J,res,rho,accepted,pred,gate_rounds,stall,curv,t,S,nlp,nlp_fallback,pred_zero,used_cauchy,mode,rho_raw,noise_reject,c1,c2,sa_mode,sa_solves,sa_anchored,sa_event,kappa_C,kappa_s,eta_J_cand,sum_etaJ,e2_feasible,e2_suppressed
+0,1000000.0,1.3576493757375396,0.6740533969001649,0.037865886542155884,0.05000295613645162,0.020985867145650424,nan,1,1.3360764497223456,0,0,nan,0.4456772804260254,1.0,trust-constr,0,0,0,tr,nan,0,1.0,1.0,frozen,0,0,,nan,nan,nan,nan,-1,0
+1,1000000.0,0.021572926015194036,1.7605488900486955e-11,3.7442714393961207,2.3870549695223002,1.3867763709279588,nan,1,0.0,0,0,nan,0.0314021110534668,1.0,,0,1,0,tr,nan,0,4.912967305581425,3.0366121779672643,frozen,0,0,,nan,nan,nan,nan,-1,0

@@ -1,0 +1,117 @@
+{
+ "fixtures_forked": 17,
+ "fixtures_with_entry": 13,
+ "all_forks_clean": true,
+ "outcome_counts": {
+  "certification differs": 2,
+  "iterates differ, same return": 1,
+  "no Mode A entry": 4,
+  "returned control differs": 2,
+  "same iterates and stop": 4,
+  "same iterates, different stop": 4
+ },
+ "regime_realized": {
+  "A": [],
+  "B": [
+   "B_c5_s1_tol6.5e-5",
+   "B_c5_s3_tol5.65e-5"
+  ],
+  "C": [
+   "C_e1_c4w_s0",
+   "C_e1_c4w_s2"
+  ],
+  "D": [
+   "D_e3_c4w_s0",
+   "D_e3_c4w_s1",
+   "D_e3_c4w_s2"
+  ],
+  "F": [
+   "F_bad_c4_s2",
+   "F_std_c5_s1",
+   "F_std_c5_s3"
+  ]
+ },
+ "pde_solves_total": {
+  "on": 173,
+  "off": 233
+ },
+ "pde_solves_on_less": [
+  "A_c2ood_norefine_s0",
+  "A_c2ood_norefine_s1",
+  "A_c2ood_norefine_s2",
+  "B_c5_s1_tol6.5e-5",
+  "B_c5_s3_tol5.65e-5",
+  "C_e1_c4w_s0",
+  "D_e3_c4w_s0"
+ ],
+ "pde_solves_on_more": [],
+ "modeA_steps_tried_total": 33,
+ "modeA_steps_accepted_total": 3,
+ "modeA_steps_accepted": [
+  [
+   "C_e1_c4w_s1",
+   "7",
+   "off accepted its own step at that iteration"
+  ],
+  [
+   "C_e1_c4w_s2",
+   "9",
+   "off accepted its own step at that iteration"
+  ],
+  [
+   "D_e3_c4w_s1",
+   "18",
+   "off rejected"
+  ]
+ ],
+ "modeA_rejections": {
+  "certificate": 19,
+  "model": 11
+ },
+ "rejections_after_fork_on": {
+  "certificate": 35,
+  "model": 11,
+  "other": 0
+ },
+ "A_bias_gpu": {
+  "A_c2ood_norefine_s0": 0.14922893941585322,
+  "A_c2ood_norefine_s1": 0.14043021500700562,
+  "A_c2ood_norefine_s2": 0.13048035083853984,
+  "A_c2w_tol2e-5_s0": 0.08465828641775025,
+  "A_c2w_tol2e-5_s1": 0.1884029051698859
+ },
+ "A_bias_cpu_pilot": {
+  "A_c2w_tol2e-5_s0": 1.0012317215631212
+ },
+ "B": {
+  "B_c5_s1_tol6.5e-5": {
+   "tol": 6.5e-05,
+   "on_bound_over_tol": 0.9781143589253686,
+   "off_min_bound_over_tol": 1.001816422195082,
+   "pde": [
+    18,
+    35
+   ],
+   "exact_over_tol": 0.978115215147365,
+   "status": [
+    "certified_critical_anchored",
+    "max_iters"
+   ]
+  },
+  "B_c5_s3_tol5.65e-5": {
+   "tol": 5.65e-05,
+   "on_bound_over_tol": 0.9795216710245065,
+   "off_min_bound_over_tol": 1.0236173773976127,
+   "pde": [
+    18,
+    35
+   ],
+   "exact_over_tol": 0.9795226741977974,
+   "status": [
+    "certified_critical_anchored",
+    "max_iters"
+   ]
+  }
+ },
+ "centre_audit_max_abs_rel_dev": 1.0382805726294464e-12
+}

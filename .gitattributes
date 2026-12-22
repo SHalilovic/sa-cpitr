@@ -1,0 +1,3 @@
+# Keep every file byte for byte: the run manifests and REVISED_FILES.json pin SHA-256
+# hashes of the code, which a line-ending conversion would change.
+* -text

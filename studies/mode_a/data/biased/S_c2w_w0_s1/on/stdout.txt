@@ -1,0 +1,945 @@
+[sens] sensitivity terms of the PINN loss weighted by w = 0 (patched: cpitr_core)
+
+==============================================================================
+  case2_heat1d_twoparam   budget=5 roles=R1,R2,R3 triggers=E1,E2,E3,E4 r3_when=shortfall
+  config: width=16  depth=4  n_cert=64  alpha=0.01  delta0=1.0  tol=0.0001  max_iters=20  offline_epochs=6000  refine_epochs=800  max_refine_rounds=10  lbfgs_steps=120
+  source: flags[--diff]  set_defaults[-]  ctor()
+==============================================================================
+[cfg] case=case2_heat1d_twoparam p=2 device=cuda outdir=<root>/modeA_regimeA/runs_modeA_regimeA/S_c2w_w0_s1/on/run/case2_heat1d_twoparam
+[cfg] offline_scale=0.25: offline_epochs=1500, refine_epochs=200
+[SA] budget=5 roles=['R1', 'R2', 'R3'] triggers=['E1', 'E2', 'E3', 'E4'] theta=0.5 solver=case2_heat1d level=0 constants={'D': 0.1}
+[net] width=16 depth=4 trainable parameters=913
+[offline] training parametric PINN ...
+  [offline] ep     0  loss 6.239e+00
+  [offline] ep   125  loss 5.059e+00
+  [offline] ep   250  loss 4.720e+00
+  [offline] ep   375  loss 3.482e+00
+  [offline] ep   500  loss 2.907e+00
+  [offline] ep   625  loss 2.288e+00
+  [offline] ep   750  loss 1.715e+00
+  [offline] ep   875  loss 1.331e+00
+  [offline] ep  1000  loss 1.213e+00
+  [offline] ep  1125  loss 9.951e-01
+  [offline] ep  1250  loss 7.995e-01
+  [offline] ep  1375  loss 7.428e-01
+[nlp] inner solver: requested=auto -> ladder=['trust-constr', 'SLSQP']  (cyipopt not installed)
+      [k=0] grad-gate round 1/10: eta_g=3.315e-01 target=9.592e-03 deficit=34.6 S=1.000e+00  (34s)
+      [k=0] grad-gate round 2/10: eta_g=3.336e-01 target=9.544e-03 deficit=35.0 S=1.000e+00  (63s)
+      [k=0] grad-gate round 3/10: eta_g=3.389e-01 target=9.495e-03 deficit=35.7 S=1.000e+00  (92s)
+      [k=0] grad-gate round 4/10: eta_g=3.463e-01 target=9.488e-03 deficit=36.5 S=1.000e+00  (124s)
+      [k=0] grad-gate round 5/10: eta_g=3.557e-01 target=9.474e-03 deficit=37.5 S=1.000e+00  (155s)
+      [k=0] grad-gate round 6/10: eta_g=3.662e-01 target=9.473e-03 deficit=38.7 S=1.000e+00  (185s)
+      [k=0] grad-gate round 7/10: eta_g=3.708e-01 target=9.438e-03 deficit=39.3 S=1.000e+00  (216s)
+      [k=0] grad-gate round 8/10: eta_g=3.752e-01 target=9.414e-03 deficit=39.9 S=1.000e+00  (245s)
+      [k=0] grad-gate round 9/10: eta_g=3.796e-01 target=9.404e-03 deficit=40.4 S=1.000e+00  (272s)
+      [k=0] grad-gate round 10/10: eta_g=3.833e-01 target=9.394e-03 deficit=40.8 S=1.000e+00  (300s)
+[k= 0] |c|=  2.2459 D=2.00e+00 chi=6.012e-01 eta_g=3.833e-01 rho= 1.038 acc=1 mode=tr solves=0 (359.3s)
+      [k=1] grad-gate round 1/10: eta_g=2.616e-01 target=7.578e-03 deficit=34.5 S=1.000e+00  (30s)
+      [k=1] grad-gate round 2/10: eta_g=2.626e-01 target=7.569e-03 deficit=34.7 S=1.000e+00  (62s)
+      [k=1] grad-gate round 3/10: eta_g=2.625e-01 target=7.553e-03 deficit=34.8 S=1.000e+00  (92s)
+      [k=1] grad-gate round 4/10: eta_g=2.627e-01 target=7.547e-03 deficit=34.8 S=1.000e+00  (121s)
+      [k=1] grad-gate round 5/10: eta_g=2.629e-01 target=7.533e-03 deficit=34.9 S=1.000e+00  (151s)
+      [k=1] grad-gate round 6/10: eta_g=2.620e-01 target=7.513e-03 deficit=34.9 S=1.000e+00  (180s)
+      [k=1] grad-gate round 7/10: eta_g=2.622e-01 target=7.507e-03 deficit=34.9 S=1.000e+00  (208s)
+      [k=1] grad-gate round 8/10: eta_g=2.618e-01 target=7.494e-03 deficit=34.9 S=1.000e+00  (236s)
+      [k=1] grad-gate round 9/10: eta_g=2.622e-01 target=7.485e-03 deficit=35.0 S=1.000e+00  (263s)
+      [k=1] grad-gate round 10/10: eta_g=2.615e-01 target=7.467e-03 deficit=35.0 S=1.000e+00  (288s)
+[k= 1] |c|=  4.1633 D=4.00e+00 chi=4.779e-01 eta_g=2.615e-01 rho= 1.009 acc=1 mode=tr solves=0 (324.3s)
+      [k=2] grad-gate round 1/10: eta_g=1.366e-01 target=2.693e-03 deficit=50.7 S=1.000e+00  (30s)
+      [k=2] grad-gate round 2/10: eta_g=1.367e-01 target=2.687e-03 deficit=50.9 S=1.000e+00  (62s)
+      [k=2] grad-gate round 3/10: eta_g=1.359e-01 target=2.665e-03 deficit=51.0 S=1.000e+00  (93s)
+      [k=2] grad-gate round 4/10: eta_g=1.357e-01 target=2.654e-03 deficit=51.1 S=1.000e+00  (120s)
+      [k=2] grad-gate round 5/10: eta_g=1.353e-01 target=2.640e-03 deficit=51.2 S=1.000e+00  (147s)
+      [k=2] grad-gate round 6/10: eta_g=1.353e-01 target=2.636e-03 deficit=51.3 S=1.000e+00  (175s)
+      [k=2] grad-gate round 7/10: eta_g=1.358e-01 target=2.637e-03 deficit=51.5 S=1.000e+00  (203s)
+      [k=2] grad-gate round 8/10: eta_g=1.356e-01 target=2.632e-03 deficit=51.5 S=1.000e+00  (232s)
+      [k=2] grad-gate round 9/10: eta_g=1.353e-01 target=2.626e-03 deficit=51.5 S=1.000e+00  (264s)
+      [k=2] grad-gate round 10/10: eta_g=1.357e-01 target=2.631e-03 deficit=51.6 S=1.000e+00  (295s)
+[k= 2] |c|=  5.6178 D=8.00e+00 chi=1.684e-01 eta_g=1.365e-01 rho= 0.901 acc=1 mode=tr solves=0 (623.0s)
+      [k=3] grad-gate round 1/10: eta_g=4.123e-02 target=5.695e-04 deficit=72.4 S=1.000e+00  (31s)
+      [k=3] grad-gate round 2/10: eta_g=4.085e-02 target=5.672e-04 deficit=72.0 S=1.000e+00  (58s)
+      [k=3] grad-gate round 3/10: eta_g=4.111e-02 target=5.717e-04 deficit=71.9 S=1.000e+00  (88s)
+      [k=3] grad-gate round 4/10: eta_g=4.101e-02 target=5.741e-04 deficit=71.4 S=1.000e+00  (118s)
+      [k=3] grad-gate round 5/10: eta_g=4.073e-02 target=5.672e-04 deficit=71.8 S=1.000e+00  (149s)
+      [k=3] grad-gate round 6/10: eta_g=4.100e-02 target=5.738e-04 deficit=71.5 S=1.000e+00  (178s)
+      [k=3] grad-gate round 7/10: eta_g=4.123e-02 target=5.769e-04 deficit=71.5 S=1.000e+00  (209s)
+      [k=3] grad-gate round 8/10: eta_g=4.086e-02 target=5.686e-04 deficit=71.9 S=1.000e+00  (237s)
+      [k=3] grad-gate round 9/10: eta_g=4.084e-02 target=5.691e-04 deficit=71.8 S=1.000e+00  (264s)
+      [k=3] grad-gate round 10/10: eta_g=4.093e-02 target=5.657e-04 deficit=72.4 S=1.000e+00  (292s)
+[k= 3] |c|=  5.3497 D=1.60e+01 chi=3.620e-02 eta_g=4.132e-02 rho= 0.778 acc=1 mode=tr solves=0 (621.6s)
+      [k=4] grad-gate round 1/10: eta_g=9.558e-03 target=6.837e-05 deficit=139.8 S=1.000e+00  (30s)
+      [k=4] grad-gate round 2/10: eta_g=9.319e-03 target=6.958e-05 deficit=133.9 S=1.000e+00  (62s)
+      [k=4] grad-gate round 3/10: eta_g=9.070e-03 target=6.941e-05 deficit=130.7 S=1.000e+00  (91s)
+      [k=4] grad-gate round 4/10: eta_g=8.890e-03 target=6.905e-05 deficit=128.8 S=1.000e+00  (120s)
+      [k=4] grad-gate round 5/10: eta_g=8.756e-03 target=6.928e-05 deficit=126.4 S=1.000e+00  (151s)
+      [k=4] grad-gate round 6/10: eta_g=8.756e-03 target=6.900e-05 deficit=126.9 S=1.000e+00  (182s)
+      [k=4] grad-gate round 7/10: eta_g=8.727e-03 target=6.991e-05 deficit=124.8 S=1.000e+00  (210s)
+      [k=4] grad-gate round 8/10: eta_g=8.829e-03 target=7.007e-05 deficit=126.0 S=1.000e+00  (239s)
+      [k=4] grad-gate round 9/10: eta_g=8.732e-03 target=6.975e-05 deficit=125.2 S=1.000e+00  (268s)
+      [k=4] grad-gate round 10/10: eta_g=8.674e-03 target=7.020e-05 deficit=123.6 S=1.000e+00  (298s)
+[k= 4] |c|=  5.3925 D=1.60e+01 chi=4.493e-03 eta_g=8.727e-03 rho= 0.322 acc=1 mode=tr solves=0 (915.5s)
+      [k=5] grad-gate round 1/10: eta_g=3.887e-03 target=1.830e-05 deficit=212.4 S=1.000e+00  (27s)
+      [k=5] grad-gate round 2/10: eta_g=3.796e-03 target=1.553e-05 deficit=244.4 S=1.000e+00  (50s)
+      [k=5] grad-gate round 3/10: eta_g=3.804e-03 target=1.823e-05 deficit=208.6 S=1.000e+00  (78s)
+      [k=5] grad-gate round 4/10: eta_g=3.850e-03 target=1.823e-05 deficit=211.2 S=1.000e+00  (109s)
+      [k=5] grad-gate round 5/10: eta_g=3.739e-03 target=1.789e-05 deficit=209.0 S=1.000e+00  (132s)
+      [k=5] grad-gate round 6/10: eta_g=3.789e-03 target=1.830e-05 deficit=207.1 S=1.000e+00  (161s)
+      [k=5] grad-gate round 7/10: eta_g=3.683e-03 target=1.808e-05 deficit=203.7 S=1.000e+00  (190s)
+      [k=5] grad-gate round 8/10: eta_g=3.684e-03 target=1.819e-05 deficit=202.5 S=1.000e+00  (220s)
+      [k=5] grad-gate round 9/10: eta_g=3.696e-03 target=1.812e-05 deficit=204.0 S=1.000e+00  (248s)
+      [k=5] grad-gate round 10/10: eta_g=3.666e-03 target=1.812e-05 deficit=202.3 S=1.000e+00  (276s)
+[k= 5] |c|=  5.3925 D=1.60e+01 chi=1.160e-03 eta_g=3.460e-03 rho=-1.764 acc=0 mode=tr solves=0 (933.1s)
+      [k=6] grad-gate round 1/10: eta_g=3.515e-03 target=1.839e-05 deficit=191.2 S=1.000e+00  (31s)
+      [k=6] grad-gate round 2/10: eta_g=3.524e-03 target=1.826e-05 deficit=193.0 S=1.000e+00  (60s)
+      [k=6] grad-gate round 3/10: eta_g=3.587e-03 target=1.820e-05 deficit=197.1 S=1.000e+00  (89s)
+      [k=6] grad-gate round 4/10: eta_g=3.489e-03 target=1.806e-05 deficit=193.2 S=1.000e+00  (118s)
+      [k=6] grad-gate round 5/10: eta_g=3.554e-03 target=1.849e-05 deficit=192.3 S=1.000e+00  (147s)
+      [k=6] grad-gate round 6/10: eta_g=3.430e-03 target=1.816e-05 deficit=188.9 S=1.000e+00  (179s)
+      [k=6] grad-gate round 7/10: eta_g=3.451e-03 target=1.859e-05 deficit=185.6 S=1.000e+00  (209s)
+      [k=6] grad-gate round 8/10: eta_g=3.423e-03 target=1.835e-05 deficit=186.6 S=1.000e+00  (240s)
+      [k=6] grad-gate round 9/10: eta_g=3.487e-03 target=1.858e-05 deficit=187.7 S=1.000e+00  (269s)
+      [k=6] grad-gate round 10/10: eta_g=3.407e-03 target=1.823e-05 deficit=186.8 S=1.000e+00  (299s)
+      [SA] E2 noise streak -> R1 recentering scheduled
+[k= 6] |c|=  5.3925 D=1.60e+01 chi=1.167e-03 eta_g=3.320e-03 rho=-1.104 acc=0 mode=tr solves=0 (940.6s)
+      [SA] R1 solve at k=7: delta_a=4.465e-13 valid=True (budget 4 left)
+      [SA] R1 sharpened eta_J 7.307e-06 -> 1.283e-07
+      [k=7] grad-gate round 1/10: eta_g=3.330e-03 target=1.863e-05 deficit=178.7 S=1.000e+00  (29s)
+      [k=7] grad-gate round 2/10: eta_g=3.308e-03 target=1.853e-05 deficit=178.5 S=1.000e+00  (57s)
+      [k=7] grad-gate round 3/10: eta_g=3.249e-03 target=1.735e-05 deficit=187.3 S=1.000e+00  (86s)
+      [k=7] grad-gate round 4/10: eta_g=3.260e-03 target=1.691e-05 deficit=192.8 S=1.000e+00  (113s)
+      [k=7] grad-gate round 5/10: eta_g=3.287e-03 target=1.875e-05 deficit=175.3 S=1.000e+00  (140s)
+      [k=7] grad-gate round 6/10: eta_g=3.248e-03 target=1.842e-05 deficit=176.3 S=1.000e+00  (167s)
+      [k=7] grad-gate round 7/10: eta_g=3.319e-03 target=1.853e-05 deficit=179.1 S=1.000e+00  (194s)
+      [k=7] grad-gate round 8/10: eta_g=3.321e-03 target=1.845e-05 deficit=180.1 S=1.000e+00  (222s)
+      [k=7] grad-gate round 9/10: eta_g=3.284e-03 target=1.866e-05 deficit=176.0 S=1.000e+00  (248s)
+      [k=7] grad-gate round 10/10: eta_g=3.227e-03 target=1.785e-05 deficit=180.9 S=1.000e+00  (275s)
+      [SA] R2 solve at k=7: delta_a=4.465e-13 valid=True (budget 3 left)
+      [SA] consistency OK at k=7: ||g_theta-g_a||=2.420e-04 <= eta_g+eta_g^h=3.227e-03
+      [fork] enter_mode_A #0 at k=7 via budget-first (futility): APPLIED; net 199146833100
+      [SA] budget-first (futility): R2 -> MODE A, eta_g 3.227e-03 -> 2.896e-13
+      [modeA-fix] delta recomputed for the current surrogate (net version 139): |shift|=3.579e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 139): |shift|=3.334e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 140): |shift|=3.830e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 140): |shift|=9.762e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 141): |shift|=5.422e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 141): |shift|=9.270e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 141): |shift|=2.380e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 141): |shift|=5.425e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 142): |shift|=1.367e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 142): |shift|=1.133e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 142): |shift|=2.406e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 142): |shift|=4.809e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 143): |shift|=1.420e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 143): |shift|=1.183e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 143): |shift|=3.850e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 143): |shift|=9.967e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 144): |shift|=1.203e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 144): |shift|=1.597e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 144): |shift|=1.663e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 144): |shift|=1.294e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 145): |shift|=1.722e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 145): |shift|=1.567e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 145): |shift|=2.631e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 145): |shift|=2.833e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 146): |shift|=1.187e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 146): |shift|=1.446e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 146): |shift|=3.282e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 146): |shift|=3.452e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 147): |shift|=1.610e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 147): |shift|=1.282e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 147): |shift|=2.860e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 147): |shift|=2.573e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 148): |shift|=6.355e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 148): |shift|=9.264e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 148): |shift|=2.685e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 148): |shift|=2.692e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 148): |shift|=1.259e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 148): |shift|=1.260e-03
+      [SA] E2 noise streak -> R1 recentering scheduled
+      [modeA-fix] delta recomputed for the current surrogate (net version 148): |shift|=3.934e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 148): |shift|=1.158e-04
+[k= 7] |c|=  5.3925 D=1.60e+01 chi=1.234e-03 eta_g=2.896e-13 rho=-0.104 acc=0 mode=modeA solves=2 (882.9s)
+      [SA] R1 solve at k=8: delta_a=4.465e-13 valid=True (budget 2 left)
+      [SA] R1 gain discipline FAILED at k=8: eta_J 8.986e-07 -> 8.986e-07 (needed <= 0.5x).  R1 disabled at this control; refining the solver mesh.
+      [SA] solver mesh escalated to level 1: {'nq': 180}
+      [modeA-fix] delta recomputed for the current surrogate (net version 149): |shift|=1.048e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 149): |shift|=1.433e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 150): |shift|=2.519e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 150): |shift|=3.421e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 151): |shift|=1.281e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 151): |shift|=1.018e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 151): |shift|=2.973e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 151): |shift|=9.528e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 152): |shift|=1.473e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 152): |shift|=1.765e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 152): |shift|=3.341e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 152): |shift|=4.178e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 153): |shift|=3.070e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 153): |shift|=2.741e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 153): |shift|=1.506e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 153): |shift|=1.405e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 154): |shift|=1.429e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 154): |shift|=1.274e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 154): |shift|=2.243e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 154): |shift|=6.969e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 155): |shift|=1.363e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 155): |shift|=1.150e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 155): |shift|=2.955e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 155): |shift|=1.266e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 156): |shift|=8.495e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 156): |shift|=1.137e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 156): |shift|=1.570e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 156): |shift|=1.374e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 157): |shift|=1.091e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 157): |shift|=1.253e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 157): |shift|=3.515e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 157): |shift|=5.996e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 158): |shift|=1.122e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 158): |shift|=7.613e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 158): |shift|=2.272e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 158): |shift|=8.094e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 159): |shift|=1.126e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 159): |shift|=9.114e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 159): |shift|=1.525e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 159): |shift|=1.467e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 160): |shift|=2.989e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 160): |shift|=3.141e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 160): |shift|=2.859e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 160): |shift|=1.341e-05
+[k= 8] |c|=  5.3925 D=8.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.390 acc=0 mode=modeA solves=3 (624.2s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 161): |shift|=2.198e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 161): |shift|=2.477e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 162): |shift|=2.780e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 162): |shift|=2.176e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 163): |shift|=2.545e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 163): |shift|=2.831e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 163): |shift|=3.719e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 163): |shift|=7.110e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 164): |shift|=1.836e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 164): |shift|=1.465e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 164): |shift|=3.424e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 164): |shift|=3.693e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 165): |shift|=1.517e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 165): |shift|=1.182e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 165): |shift|=2.430e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 165): |shift|=5.810e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 166): |shift|=9.513e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 166): |shift|=1.197e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 166): |shift|=4.509e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 166): |shift|=1.510e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 167): |shift|=5.766e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 167): |shift|=1.014e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 167): |shift|=2.595e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 167): |shift|=3.876e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 168): |shift|=1.622e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 168): |shift|=1.362e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 168): |shift|=1.719e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 168): |shift|=1.301e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 169): |shift|=1.001e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 169): |shift|=1.175e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 169): |shift|=2.983e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 169): |shift|=1.634e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 170): |shift|=1.517e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 170): |shift|=1.214e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 170): |shift|=3.606e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 170): |shift|=6.149e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 171): |shift|=1.622e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 171): |shift|=1.974e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 171): |shift|=2.077e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 171): |shift|=8.777e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 172): |shift|=2.589e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 172): |shift|=2.799e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 172): |shift|=3.243e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 172): |shift|=1.543e-05
+[k= 9] |c|=  5.3925 D=8.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.263 acc=0 mode=modeA solves=3 (629.9s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 173): |shift|=1.393e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 173): |shift|=1.081e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 174): |shift|=2.461e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 174): |shift|=4.721e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 175): |shift|=1.577e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 175): |shift|=1.831e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 175): |shift|=2.804e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 175): |shift|=2.313e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 176): |shift|=1.767e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 176): |shift|=1.490e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 176): |shift|=3.481e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 176): |shift|=4.377e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 177): |shift|=1.116e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 177): |shift|=1.461e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 177): |shift|=2.857e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 177): |shift|=1.836e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 178): |shift|=1.557e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 178): |shift|=1.271e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 178): |shift|=3.613e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 178): |shift|=6.050e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 179): |shift|=1.247e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 179): |shift|=1.597e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 179): |shift|=2.963e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 179): |shift|=1.055e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 180): |shift|=1.613e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 180): |shift|=1.314e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 180): |shift|=2.455e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 180): |shift|=4.450e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 181): |shift|=7.616e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 181): |shift|=1.008e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 181): |shift|=3.140e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 181): |shift|=1.521e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 182): |shift|=5.863e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 182): |shift|=9.037e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 182): |shift|=3.458e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 182): |shift|=4.148e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 183): |shift|=1.667e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 183): |shift|=1.331e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 183): |shift|=2.194e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 183): |shift|=6.520e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 184): |shift|=8.824e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 184): |shift|=1.102e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 184): |shift|=3.367e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 184): |shift|=3.875e-05
+[k=10] |c|=  5.3925 D=8.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.228 acc=0 mode=modeA solves=3 (640.6s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 185): |shift|=1.978e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 185): |shift|=1.654e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 186): |shift|=2.945e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 186): |shift|=1.179e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 187): |shift|=1.688e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 187): |shift|=1.991e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 187): |shift|=3.140e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 187): |shift|=2.025e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 188): |shift|=1.699e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 188): |shift|=1.384e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 188): |shift|=3.015e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 188): |shift|=4.532e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 189): |shift|=8.388e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 189): |shift|=1.132e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 189): |shift|=3.069e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 189): |shift|=1.881e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 190): |shift|=1.458e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 190): |shift|=1.144e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 190): |shift|=3.282e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 190): |shift|=2.552e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 191): |shift|=7.444e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 191): |shift|=1.060e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 191): |shift|=2.873e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 191): |shift|=6.489e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 192): |shift|=9.894e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 192): |shift|=1.277e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 192): |shift|=3.333e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 192): |shift|=3.063e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 193): |shift|=1.618e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 193): |shift|=1.281e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 193): |shift|=3.168e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 193): |shift|=2.100e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 194): |shift|=1.663e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 194): |shift|=1.344e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 194): |shift|=2.991e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 194): |shift|=6.069e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 195): |shift|=8.932e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 195): |shift|=1.183e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 195): |shift|=2.982e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 195): |shift|=3.032e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 196): |shift|=5.887e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 196): |shift|=8.863e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 196): |shift|=2.654e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 196): |shift|=2.902e-05
+[k=11] |c|=  5.3925 D=8.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.130 acc=0 mode=modeA solves=3 (641.8s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 197): |shift|=1.301e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 197): |shift|=1.557e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 198): |shift|=3.498e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 198): |shift|=4.991e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 199): |shift|=1.374e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 199): |shift|=1.735e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 199): |shift|=2.953e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 199): |shift|=2.210e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 200): |shift|=1.861e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 200): |shift|=1.567e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 200): |shift|=3.340e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 200): |shift|=3.410e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 201): |shift|=1.699e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 201): |shift|=1.374e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 201): |shift|=3.042e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 201): |shift|=7.283e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 202): |shift|=1.470e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 202): |shift|=1.158e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 202): |shift|=3.312e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 202): |shift|=2.088e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 203): |shift|=9.832e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 203): |shift|=1.304e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 203): |shift|=2.957e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 203): |shift|=6.829e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 204): |shift|=9.596e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 204): |shift|=1.254e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 204): |shift|=3.199e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 204): |shift|=1.141e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 205): |shift|=1.547e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 205): |shift|=1.221e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 205): |shift|=3.332e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 205): |shift|=3.507e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 206): |shift|=9.696e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 206): |shift|=1.298e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 206): |shift|=3.151e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 206): |shift|=2.034e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 207): |shift|=1.267e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 207): |shift|=9.591e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 207): |shift|=2.860e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 207): |shift|=5.457e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 208): |shift|=8.201e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 208): |shift|=1.109e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 208): |shift|=2.779e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 208): |shift|=1.950e-05
+[k=12] |c|=  5.3925 D=4.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.129 acc=0 mode=modeA solves=3 (634.4s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 209): |shift|=1.030e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 209): |shift|=1.295e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 210): |shift|=3.533e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 210): |shift|=5.532e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 211): |shift|=2.997e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 211): |shift|=3.361e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 211): |shift|=2.965e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 211): |shift|=1.688e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 212): |shift|=2.858e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 212): |shift|=3.153e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 212): |shift|=3.308e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 212): |shift|=2.432e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 213): |shift|=9.288e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 213): |shift|=1.256e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 213): |shift|=3.081e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 213): |shift|=9.926e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 214): |shift|=1.254e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 214): |shift|=9.432e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 214): |shift|=3.281e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 214): |shift|=2.705e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 215): |shift|=1.105e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 215): |shift|=7.847e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 215): |shift|=2.971e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 215): |shift|=1.219e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 216): |shift|=1.311e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 216): |shift|=1.016e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 216): |shift|=3.174e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 216): |shift|=2.110e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 217): |shift|=1.434e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 217): |shift|=1.114e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 217): |shift|=3.283e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 217): |shift|=4.211e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 218): |shift|=5.456e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 218): |shift|=8.771e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 218): |shift|=3.180e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 218): |shift|=2.131e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 219): |shift|=1.157e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 219): |shift|=1.467e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 219): |shift|=2.857e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 219): |shift|=1.748e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 220): |shift|=1.273e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 220): |shift|=1.556e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 220): |shift|=2.816e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 220): |shift|=6.668e-06
+[k=13] |c|=  5.3925 D=4.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.136 acc=0 mode=modeA solves=3 (628.6s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 221): |shift|=1.944e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 221): |shift|=1.676e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 222): |shift|=3.523e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 222): |shift|=8.028e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 223): |shift|=1.343e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 223): |shift|=1.707e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 223): |shift|=2.960e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 223): |shift|=4.893e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 224): |shift|=9.380e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 224): |shift|=6.459e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 224): |shift|=3.263e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 224): |shift|=2.970e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 225): |shift|=3.571e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 225): |shift|=3.894e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 225): |shift|=3.057e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 225): |shift|=9.218e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 226): |shift|=1.216e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 226): |shift|=1.524e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 226): |shift|=3.260e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 226): |shift|=4.208e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 227): |shift|=3.493e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 227): |shift|=3.176e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 227): |shift|=2.951e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 227): |shift|=5.955e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 228): |shift|=3.024e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 228): |shift|=5.935e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 228): |shift|=3.088e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 228): |shift|=2.549e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 229): |shift|=9.667e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 229): |shift|=1.278e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 229): |shift|=3.232e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 229): |shift|=3.035e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 230): |shift|=2.082e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 230): |shift|=2.412e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 230): |shift|=3.108e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 230): |shift|=4.743e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 231): |shift|=2.163e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 231): |shift|=2.464e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 231): |shift|=2.745e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 231): |shift|=7.242e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 232): |shift|=1.436e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 232): |shift|=1.161e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 232): |shift|=2.811e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 232): |shift|=1.425e-05
+[k=14] |c|=  5.3925 D=4.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.118 acc=0 mode=modeA solves=3 (2619.6s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 233): |shift|=3.863e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 233): |shift|=3.590e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 234): |shift|=3.549e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 234): |shift|=6.899e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 235): |shift|=1.504e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 235): |shift|=1.141e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 235): |shift|=2.950e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 235): |shift|=1.097e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 236): |shift|=2.466e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 236): |shift|=2.173e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 236): |shift|=3.256e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 236): |shift|=2.824e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 237): |shift|=3.932e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 237): |shift|=3.610e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 237): |shift|=3.062e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 237): |shift|=1.279e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 238): |shift|=1.101e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 238): |shift|=1.411e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 238): |shift|=3.269e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 238): |shift|=2.688e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 239): |shift|=1.341e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 239): |shift|=1.022e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 239): |shift|=2.982e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 239): |shift|=1.107e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 240): |shift|=1.488e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 240): |shift|=1.192e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 240): |shift|=3.123e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 240): |shift|=2.243e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 241): |shift|=5.958e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 241): |shift|=9.092e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 241): |shift|=3.269e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 241): |shift|=2.647e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 242): |shift|=8.272e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 242): |shift|=1.156e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 242): |shift|=3.062e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 242): |shift|=2.823e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 243): |shift|=9.569e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 243): |shift|=1.258e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 243): |shift|=2.747e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 243): |shift|=3.293e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 244): |shift|=1.283e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 244): |shift|=1.012e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 244): |shift|=2.839e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 244): |shift|=1.234e-05
+[k=15] |c|=  5.3925 D=4.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.128 acc=0 mode=modeA solves=3 (2160.6s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 245): |shift|=1.264e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 245): |shift|=1.543e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 246): |shift|=3.585e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 246): |shift|=6.162e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 247): |shift|=1.167e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 247): |shift|=1.532e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 247): |shift|=2.978e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 247): |shift|=2.901e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 248): |shift|=1.637e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 248): |shift|=1.338e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 248): |shift|=3.299e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 248): |shift|=1.807e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 249): |shift|=1.049e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 249): |shift|=1.370e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 249): |shift|=3.062e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 249): |shift|=1.631e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 250): |shift|=1.743e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 250): |shift|=1.430e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 250): |shift|=3.289e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 250): |shift|=3.488e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 251): |shift|=2.590e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 251): |shift|=5.635e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 251): |shift|=3.023e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 251): |shift|=7.871e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 252): |shift|=2.327e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 252): |shift|=2.026e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 252): |shift|=3.134e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 252): |shift|=1.346e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 253): |shift|=2.708e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 253): |shift|=2.397e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 253): |shift|=3.242e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 253): |shift|=2.619e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 254): |shift|=8.957e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 254): |shift|=1.226e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 254): |shift|=3.069e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 254): |shift|=1.255e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 255): |shift|=1.539e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 255): |shift|=1.240e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 255): |shift|=2.700e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 255): |shift|=3.052e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 256): |shift|=3.230e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 256): |shift|=5.738e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 256): |shift|=2.883e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 256): |shift|=2.740e-05
+[k=16] |c|=  5.3925 D=2.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.129 acc=0 mode=modeA solves=3 (638.9s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 257): |shift|=3.364e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 257): |shift|=3.087e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 258): |shift|=3.552e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 258): |shift|=7.413e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 259): |shift|=2.188e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 259): |shift|=1.825e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 259): |shift|=2.958e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 259): |shift|=1.387e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 260): |shift|=1.195e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 260): |shift|=1.489e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 260): |shift|=3.242e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 260): |shift|=1.970e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 261): |shift|=1.703e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 261): |shift|=1.384e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 261): |shift|=3.056e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 261): |shift|=2.866e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 262): |shift|=1.198e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 262): |shift|=1.507e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 262): |shift|=3.252e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 262): |shift|=3.796e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 263): |shift|=1.502e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 263): |shift|=1.187e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 263): |shift|=2.974e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 263): |shift|=1.737e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 264): |shift|=1.101e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 264): |shift|=1.399e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 264): |shift|=3.088e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 264): |shift|=2.695e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 265): |shift|=2.635e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 265): |shift|=2.950e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 265): |shift|=3.301e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 265): |shift|=2.244e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 266): |shift|=1.154e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 266): |shift|=8.249e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 266): |shift|=3.016e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 266): |shift|=6.228e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 267): |shift|=1.520e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 267): |shift|=1.228e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 267): |shift|=2.604e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 267): |shift|=2.910e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 268): |shift|=5.732e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 268): |shift|=8.336e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 268): |shift|=2.873e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 268): |shift|=4.389e-06
+[k=17] |c|=  5.3925 D=2.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.129 acc=0 mode=modeA solves=3 (635.0s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 269): |shift|=2.177e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 269): |shift|=2.459e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 270): |shift|=3.579e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 270): |shift|=7.801e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 271): |shift|=1.265e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 271): |shift|=8.976e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 271): |shift|=3.008e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 271): |shift|=5.894e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 272): |shift|=1.720e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 272): |shift|=1.420e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 272): |shift|=3.264e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 272): |shift|=2.260e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 273): |shift|=1.898e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 273): |shift|=1.576e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 273): |shift|=3.105e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 273): |shift|=4.330e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 274): |shift|=9.847e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 274): |shift|=1.296e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 274): |shift|=3.275e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 274): |shift|=1.744e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 275): |shift|=2.745e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 275): |shift|=3.062e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 275): |shift|=3.004e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 275): |shift|=6.598e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 276): |shift|=9.581e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 276): |shift|=1.260e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 276): |shift|=3.109e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 276): |shift|=1.809e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 277): |shift|=1.026e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 277): |shift|=1.340e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 277): |shift|=3.300e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 277): |shift|=2.387e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 278): |shift|=6.976e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 278): |shift|=1.033e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 278): |shift|=3.098e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 278): |shift|=7.667e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 279): |shift|=1.187e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 279): |shift|=8.893e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 279): |shift|=2.648e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 279): |shift|=4.459e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 280): |shift|=1.329e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 280): |shift|=1.066e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 280): |shift|=2.949e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 280): |shift|=1.153e-05
+[k=18] |c|=  5.3925 D=2.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.132 acc=0 mode=modeA solves=3 (638.9s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 281): |shift|=1.747e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 281): |shift|=1.463e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 282): |shift|=3.560e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 282): |shift|=6.618e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 283): |shift|=2.287e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 283): |shift|=1.923e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 283): |shift|=2.993e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 283): |shift|=7.006e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 284): |shift|=8.098e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 284): |shift|=1.106e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 284): |shift|=3.228e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 284): |shift|=3.338e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 285): |shift|=1.696e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 285): |shift|=1.381e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 285): |shift|=3.052e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 285): |shift|=1.808e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 286): |shift|=1.588e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 286): |shift|=1.276e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 286): |shift|=3.261e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 286): |shift|=2.876e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 287): |shift|=5.006e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 287): |shift|=8.137e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 287): |shift|=2.998e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 287): |shift|=1.750e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 288): |shift|=1.476e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 288): |shift|=1.176e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 288): |shift|=3.069e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 288): |shift|=2.008e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 289): |shift|=7.225e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 289): |shift|=1.032e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 289): |shift|=3.259e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 289): |shift|=1.574e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 290): |shift|=9.196e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 290): |shift|=1.247e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 290): |shift|=3.044e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 290): |shift|=1.287e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 291): |shift|=1.120e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 291): |shift|=1.417e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 291): |shift|=2.599e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 291): |shift|=4.659e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 292): |shift|=1.455e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 292): |shift|=1.197e-03
+      [modeA-fix] delta recomputed for the current surrogate (net version 292): |shift|=2.935e-04
+      [modeA-fix] delta recomputed for the current surrogate (net version 292): |shift|=1.904e-05
+[k=19] |c|=  5.3925 D=2.00e+00 chi=1.234e-03 eta_g=2.896e-13 rho=-1.123 acc=0 mode=modeA solves=3 (635.9s)
+      [modeA-fix] delta recomputed for the current surrogate (net version 293): |shift|=5.509e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 293): |shift|=5.841e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 294): |shift|=7.099e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 294): |shift|=3.490e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 295): |shift|=2.581e-05
+      [modeA-fix] delta recomputed for the current surrogate (net version 295): |shift|=9.695e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 296): |shift|=8.831e-06
+      [modeA-fix] delta recomputed for the current surrogate (net version 296): |shift|=6.463e-06
+{
+  "case": "case2_heat1d_twoparam",
+  "p": 2,
+  "status": "max_iters",
+  "terminal_certificate": false,
+  "terminal_certificate_anchored": false,
+  "terminal_certificate_relative": false,
+  "gates_held_all_iters": false,
+  "gate_stall_iters": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "certified_run": false,
+  "c_final": [
+    5.007270834202521,
+    2.001570672510204
+  ],
+  "terminal_bound": 0.001233775840521346,
+  "best_certified_bound": 0.001233775840521346,
+  "best_iter": 8,
+  "best_point": [
+    5.007270834202521,
+    2.001570672510204
+  ],
+  "returned_iterate": "terminal",
+  "returned_bound": 0.001233775840521346,
+  "terminal_point": [
+    5.007270834202521,
+    2.001570672510204
+  ],
+  "eta_g_final": 2.89643672267283e-13,
+  "eta_J_final": 6.246298560892331e-06,
+  "chi_final": 0.0012337758402317022,
+  "n_parameters": 913,
+  "width": 16,
+  "depth": 4,
+  "eta_g_floor": 2.89643672267283e-13,
+  "eta_J_floor": 1.1286482274939113e-07,
+  "chi_min": 0.0011595403526025528,
+  "offline_seconds": 125.20650362968445,
+  "eta_g_probe": 2.89643672267283e-13,
+  "gate_scale_mode": "abs",
+  "gate_scale_S_final": 1.0,
+  "gate_scale_source": "abs",
+  "inner_method_resolved": "trust-constr",
+  "pred_zero_iters": [],
+  "inner_fallback_iters": [],
+  "terminal_refine_iters": [],
+  "eta_g_required": 0.0,
+  "noise_reject_iters": [
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19
+  ],
+  "delta_min_effective": 9.433981132056603e-05,
+  "delta_final": 2.0,
+  "control_basis": "sin(k pi x), k=1,2: ORTHOGONAL but not normalized (||.||_L2 = 1/sqrt2), so coefficient norm = sqrt2 x L2(Omega) norm -- a fixed constant",
+  "optimality_gap": {
+    "mu_hat": -0.6840652452997115,
+    "L_hat": 0.8892869874372971,
+    "lambda_min_H_theta": 0.038899726137955566,
+    "lambda_max_H_theta": 0.16632201599963012,
+    "E_spectral": 0.7229649714376669,
+    "E_frobenius": 0.7244710800941979,
+    "hessian_constant": true,
+    "gap_certified": false,
+    "reason": "mu_hat <= 0: surrogate not accurate enough (||E||_2 >= lambda_min(H_theta)) or Hessian not positive definite"
+  },
+  "iters": 20,
+  "accepts": 5,
+  "wall_seconds": 16853.94300365448,
+  "seed": 1,
+  "offline_scale": 0.25,
+  "frozen_surrogate": false,
+  "e1_guard": "race",
+  "abstain_policy": "budget_first",
+  "ej_policy": "demand",
+  "r1_gain_expect": 0.05,
+  "abstained_with_budget": null,
+  "e2_suppressed_iters": [],
+  "budget_first_events": [
+    {
+      "k": 7,
+      "reason": "futility",
+      "role": "R2",
+      "outcome": "mode_A",
+      "eta_g_h": 2.89643672267283e-13
+    }
+  ],
+  "kappa_hat": {
+    "kappa_C_max": 0.0,
+    "kappa_s_max": 0.1496646734300617,
+    "kappa_hat": 0.1496646734300617
+  },
+  "constants": {
+    "eta1": 0.1,
+    "eta2": 0.75,
+    "kappa_g": 0.015625,
+    "kappa_J": 0.03125,
+    "tol": 0.0001
+  },
+  "validation": {
+    "A_final": [
+      5.007270834202521,
+      2.001570672510204
+    ],
+    "A_true_opt": [
+      5.0,
+      2.0
+    ],
+    "abs_A_error": 0.00743855107765387,
+    "J_true": 4.529067055938582e-06,
+    "true_state_L2Q": 3.185667879002729e-05,
+    "certified_state_L2Q": 0.001159346634641724,
+    "effectivity": 36.3925769626888
+  },
+  "sa": {
+    "enabled": true,
+    "roles": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "triggers": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "gain_theta": 0.5,
+    "solver_case": "case2_heat1d",
+    "solver_level": 1,
+    "mode_A_iters": [
+      7
+    ],
+    "r3_attempts": [],
+    "r3_when": "shortfall",
+    "r3_patience": 1,
+    "consistency": {
+      "checked": true,
+      "ok": true,
+      "gap": 0.00024200180972314283,
+      "allowed": 0.0032274009492247154,
+      "action": "none"
+    },
+    "anchors_disabled": false,
+    "anchored_rows": 1,
+    "solve_budget": 5,
+    "solves_spent": 3,
+    "solves_by_role": {
+      "R1": 2,
+      "R2": 1,
+      "R3": 0,
+      "R4": 0
+    },
+    "n_state_solves": 3,
+    "n_tangent_solves": 2,
+    "solve_events": [
+      {
+        "role": "R1",
+        "k": 7,
+        "note": "E2 noise streak",
+        "delta_a": 4.4648388449022055e-13,
+        "level": 0,
+        "valid": true,
+        "c": [
+          5.007270834202521,
+          2.001570672510204
+        ]
+      },
+      {
+        "role": "R2",
+        "k": 7,
+        "note": "budget-first (futility)",
+        "delta_a": 4.4648388449022055e-13,
+        "level": 0,
+        "valid": true,
+        "c": [
+          5.007270834202521,
+          2.001570672510204
+        ]
+      },
+      {
+        "role": "R1",
+        "k": 8,
+        "note": "E2 noise streak",
+        "delta_a": 4.4648388449022055e-13,
+        "level": 0,
+        "valid": true,
+        "c": [
+          5.007270834202521,
+          2.001570672510204
+        ]
+      }
+    ]
+  }
+}
+
+======================================================================================================================
+case                  status                         cert anch      bound        chi      eta_g solv  R1/R2/R3     sec
+----------------------------------------------------------------------------------------------------------------------
+case2_heat1d_twoparam max_iters                        no    -  1.234e-03  1.234e-03  2.896e-13    3     2/1/0   16854
+----------------------------------------------------------------------------------------------------------------------
+certified 0/1   solve events 3   wall 4.72 h
+======================================================================================================================
+[fork] S_c2w_w0_s1 arm on: {'case2': 'max_iters'}  entries=1  recomputations=577  wall=16978s

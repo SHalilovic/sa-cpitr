@@ -1,0 +1,7 @@
+fixture,first_fork_fixture,first_fork_arm,first_differing_row,differing_columns,status_new_on,status_old,returned_bound_new_on,returned_bound_old,exact_new_on,exact_old,same_returned_control
+F_bad_c4_s2,bad_c4_s2,on,9,curv,max_iters,max_iters,0.00030313031603125605,0.0002943264352538251,0.0003031376019304844,0.0003031376019304844,True
+F_bad_c4_s2,bad_c4_s2,off,9,c1;c10;c11;c12;c2;c3;c4;c5;c6;c7,max_iters,certification_futile,0.00030313031603125605,0.00038196558088138895,0.0003031376019304844,0.0003144505765545054,False
+F_std_c5_s1,std_c5_s1,on,5,curv;kappa_s,certified_critical_anchored,certified_critical_anchored,6.357743333021496e-05,6.242766749615473e-05,6.357748898457872e-05,6.357748898457872e-05,True
+F_std_c5_s1,std_c5_s1,off,5,J_th;chi;curv;eta_J;eta_J_cand;eta_g;kappa_s;mode;pred;res,certified_critical_anchored,certified_critical,6.357743333021496e-05,6.951335999452326e-05,6.357748898457872e-05,6.357748898457872e-05,True
+F_std_c5_s3,std_c5_s3,on,5,curv;kappa_s,certified_critical_anchored,certified_critical_anchored,5.534297441283968e-05,5.594152390503647e-05,5.534303109217555e-05,5.534303109217555e-05,True
+F_std_c5_s3,std_c5_s3,off,5,J_th;chi;curv;eta_J;eta_J_cand;eta_g;kappa_s;mode;pred;res,certified_critical_anchored,certified_critical,5.534297441283968e-05,6.116445864166078e-05,5.534303109217555e-05,5.534303109217555e-05,True

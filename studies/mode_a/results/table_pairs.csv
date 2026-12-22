@@ -1,0 +1,3 @@
+family,pairs,certified_only_with,certified_only_without,different_control,better_with,worse_with,pde_with,pde_without
+"stress (E1, E3, futility, tol)",13,2,0,2,,,160,220
+biased surrogate gradient,10,0,1,9,6,3,267,215

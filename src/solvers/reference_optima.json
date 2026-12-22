@@ -1,0 +1,176 @@
+{
+  "case1": {
+    "case": "case1",
+    "p": 1,
+    "note": "constants taken from a logged run of the case; c_ref and the solve counts are from one SLSQP start at c0; chi_unit_step is the projected-gradient criticality with respect to the box only and is a diagnostic where other constraints are active",
+    "constants": {},
+    "c_ref": [
+      7.5
+    ],
+    "J_ref": 4.150429624504316e-34,
+    "grad_norm": 2.5286272387093286e-19,
+    "chi_unit_step": 0.0,
+    "success": true,
+    "message": "Optimization terminated successfully",
+    "n_iter": 7,
+    "n_state_solves": 8,
+    "n_tangent_solves": 8,
+    "n_starts": 1,
+    "wall_seconds": 1.02,
+    "constants_source": "constructor defaults"
+  },
+  "case2": {
+    "case": "case2",
+    "p": 2,
+    "note": "constants taken from a logged run of the case; c_ref and the solve counts are from one SLSQP start at c0; chi_unit_step is the projected-gradient criticality with respect to the box only and is a diagnostic where other constraints are active",
+    "constants": {
+      "D": 0.1,
+      "nq": 120
+    },
+    "c_ref": [
+      4.999999999987648,
+      2.0000000023364373
+    ],
+    "J_ref": 1.103048046939822e-19,
+    "grad_norm": 9.443350583503055e-11,
+    "chi_unit_step": 9.443346428521954e-11,
+    "success": true,
+    "message": "Optimization terminated successfully",
+    "n_iter": 9,
+    "n_state_solves": 10,
+    "n_tangent_solves": 20,
+    "n_starts": 1,
+    "wall_seconds": 1.72,
+    "constants_source": "summary.json of the seed-0 CPITR run of this case"
+  },
+  "case3": {
+    "case": "case3",
+    "p": 4,
+    "note": "constants taken from a logged run of the case; c_ref and the solve counts are from one SLSQP start at c0; chi_unit_step is the projected-gradient criticality with respect to the box only and is a diagnostic where other constraints are active",
+    "constants": {},
+    "c_ref": [
+      0.7065107339190527,
+      -1.2264209849350466e-16,
+      5.796965841728012e-05,
+      -6.5398722000018135e-18
+    ],
+    "J_ref": 0.004938265853201353,
+    "grad_norm": 1.7911833450183199e-12,
+    "chi_unit_step": 1.7911339056974346e-12,
+    "success": true,
+    "message": "Optimization terminated successfully",
+    "n_iter": 10,
+    "n_state_solves": 11,
+    "n_tangent_solves": 44,
+    "n_starts": 1,
+    "wall_seconds": 0.1,
+    "constants_source": "constructor defaults"
+  },
+  "case4": {
+    "case": "case4",
+    "p": 12,
+    "note": "constants taken from a logged run of the case; c_ref and the solve counts are from one SLSQP start at c0; chi_unit_step is the projected-gradient criticality with respect to the box only and is a diagnostic where other constraints are active",
+    "constants": {
+      "a_speed": 1.0,
+      "T": 1.0,
+      "alpha": 0.001,
+      "nt": 4001
+    },
+    "c_ref": [
+      0.01251465618497331,
+      0.07422078232356089,
+      0.21626174066364307,
+      0.45293560469240884,
+      0.6102384894026541,
+      0.6939376061304535,
+      0.6939376061304194,
+      0.6102384894025714,
+      0.4529356046922798,
+      0.2162617406635311,
+      0.07422078232348164,
+      0.012514656184933987
+    ],
+    "J_ref": 0.001524934474711777,
+    "grad_norm": 9.01606784405396e-17,
+    "chi_unit_step": 9.766970746241143e-17,
+    "success": true,
+    "message": "Optimization terminated successfully",
+    "n_iter": 6,
+    "n_state_solves": 7,
+    "n_tangent_solves": 84,
+    "n_starts": 1,
+    "wall_seconds": 0.8,
+    "constants_source": "summary.json of the seed-0 CPITR run of this case"
+  },
+  "case5": {
+    "case": "case5",
+    "p": 16,
+    "note": "constants taken from a logged run of the case; c_ref and the solve counts are from one SLSQP start at c0; chi_unit_step is the projected-gradient criticality with respect to the box only and is a diagnostic where other constraints are active",
+    "constants": {
+      "nu": 0.2,
+      "alpha": 0.001,
+      "n_int": 192
+    },
+    "c_ref": [
+      -0.31738809332046797,
+      -0.5321079382281636,
+      -0.5754944902624761,
+      -0.40216999553547256,
+      -0.010653057735889798,
+      0.2861924961889032,
+      0.4781976874445317,
+      0.5634905862117301,
+      0.5452520179134862,
+      0.4287213012724376,
+      0.2193016398253374,
+      -0.07750570927964821,
+      -0.4538057167406658,
+      -0.6001031864121487,
+      -0.5404525201440787,
+      -0.31878295797911044
+    ],
+    "J_ref": 0.00966360340561266,
+    "grad_norm": 0.016990748062948258,
+    "chi_unit_step": 0.016990748062948254,
+    "success": true,
+    "message": "Optimization terminated successfully",
+    "n_iter": 57,
+    "n_state_solves": 273,
+    "n_tangent_solves": 4368,
+    "n_starts": 1,
+    "wall_seconds": 78.93,
+    "constants_source": "summary.json of the seed-0 CPITR run of this case"
+  },
+  "case6": {
+    "case": "case6",
+    "p": 10,
+    "note": "constants taken from a logged run of the case; c_ref and the solve counts are from one SLSQP start at c0; chi_unit_step is the projected-gradient criticality with respect to the box only and is a diagnostic where other constraints are active",
+    "constants": {
+      "u_target": 0.15,
+      "alpha": 0.0001
+    },
+    "c_ref": [
+      0.06279849370366557,
+      0.35224077866606246,
+      0.8696798868751785,
+      1.0937702822084616,
+      -0.0481636074456493,
+      -0.04816325945794951,
+      1.093770168932151,
+      0.8696797480454651,
+      0.3522401615466902,
+      0.06279809801205591
+    ],
+    "J_ref": 0.0019445445468505072,
+    "grad_norm": 0.0020429945978720516,
+    "chi_unit_step": 0.002042994597872078,
+    "success": true,
+    "message": "Optimization terminated successfully",
+    "n_iter": 21,
+    "n_state_solves": 22,
+    "n_tangent_solves": 220,
+    "n_starts": 1,
+    "wall_seconds": 0.1,
+    "constants_source": "summary.json of the seed-0 CPITR run of this case"
+  }
+}

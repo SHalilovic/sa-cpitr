@@ -1,0 +1,7 @@
+job,manifest_valid,exit_status,missing_results,invalid_results,pinned_inputs,unchanged_during_run,equal_to_local_or_tar_copy,loop_from_revised_src,case_from_psweep_src,anchor_requests,anchored,anchor_not_evaluated,width,n_col,epochs,solve_budget,runtime_h,run_status
+cap_p08_base_s0,True,0,0,0,37,37,37,True,True,0,0,0,128,1024,24000,0,11.7015181475,max_iters
+cap_p08_base_s1,True,0,0,0,37,37,37,True,True,0,0,0,128,1024,24000,0,12.670278410555555,max_iters
+cap_p08_base_s2,True,0,0,0,37,37,37,True,True,0,0,0,128,1024,24000,0,10.844663618333334,max_iters
+cap_p08_sa_s0,True,0,0,0,37,37,37,True,True,109,53,0,128,1024,24000,5,10.199408236666667,certified_critical_anchored
+cap_p08_sa_s1,True,0,0,0,37,37,37,True,True,112,50,0,128,1024,24000,5,10.249756429166666,certified_critical_anchored
+cap_p08_sa_s2,True,0,0,0,37,37,37,True,True,14,14,0,128,1024,24000,5,7.1001308175,certified_critical_anchored

@@ -1,0 +1,11 @@
+run,p,k,outcome,eta_J_before,eta_J_after,factor
+fix_p08_sa_s0,8,5,sharpened,2.737e-05,5.974e-07,45.81519919651825
+fix_p08_sa_s1,8,5,sharpened,5.402e-05,1.311e-06,41.205186880244085
+fix_p08_sa_s2,8,5,sharpened,1.544e-05,1.625e-07,95.01538461538462
+fix_p08_sa_s2,8,6,gain discipline failed,1.435e-07,1.435e-07,
+fix_p16_sa_s0,16,5,sharpened,0.06962,0.001256,55.42993630573249
+fix_p16_sa_s0,16,8,sharpened,0.0247,0.0005254,47.011800532927296
+fix_p16_sa_s1,16,7,sharpened,0.02338,0.0003496,66.87643020594966
+fix_p16_sa_s1,16,8,gain discipline failed,0.0002338,0.0002338,
+fix_p16_sa_s2,16,5,sharpened,0.07216,0.002095,34.443914081145586
+fix_p16_sa_s2,16,8,sharpened,0.02692,0.0002319,116.08451918930574

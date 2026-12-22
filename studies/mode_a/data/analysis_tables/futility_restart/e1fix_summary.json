@@ -1,0 +1,50 @@
+{
+ "reruns": 13,
+ "complete": 13,
+ "manifests_valid": 13,
+ "loop_from_patched_file": 13,
+ "replay_ok": 13,
+ "by_prediction": {
+  "identical": 3,
+  "identical except the mode labels of the E1 rows": 1,
+  "may change": 9
+ },
+ "changed_status": [
+  [
+   "fork1_bad_c5_s1",
+   "off",
+   "certification_futile",
+   "max_iters"
+  ]
+ ],
+ "fixtures": {
+  "A_c2ood_norefine_s2": {
+   "before": "same control",
+   "with_fix": "same control"
+  },
+  "C_e1_c4w_s0": {
+   "before": "same control",
+   "with_fix": "same control"
+  },
+  "R_c4w_w1_s0": {
+   "before": "on worse",
+   "with_fix": "on worse"
+  },
+  "S_c4w_w0_s0": {
+   "before": "on better",
+   "with_fix": "on better"
+  },
+  "S_c4w_w0_s2": {
+   "before": "same control",
+   "with_fix": "on better"
+  },
+  "S_c4w_w0_s3": {
+   "before": "same control",
+   "with_fix": "on better"
+  },
+  "fork1_bad_c5_s1": {
+   "before": "same control",
+   "with_fix": "same control"
+  }
+ }
+}
